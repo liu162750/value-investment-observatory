@@ -22,6 +22,7 @@ const reviews=JSON.parse(readFileSync('worker/investment-reviews.json','utf8'));
 const snapshot=JSON.parse(readFileSync('worker/snapshot.json','utf8'));
 // A packaged fallback must never expose the retired price levels as current tiers.
 for(const stock of snapshot.stocks){
+ if(stock.levelReview?.policyId==='swing-atr-four-tier-20261112'&&stock.levelReview.status==='adopted')continue;
  stock.levels=[null,null,null,null];stock.distances=[null,null,null,null];
  stock.levelReview={policyId:'swing-atr-four-tier-20261112',status:'pending',reason:'等待本次完整日线复核'};
  stock.sellReview={status:'pending',levels:[null,null]};stock.sellReference=null;
