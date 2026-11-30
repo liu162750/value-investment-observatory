@@ -40,14 +40,36 @@
       ]
     }
   ],
-  "verifiedEvent": {
-    "announcementId": "2026-060",
-    "symbol": "sh601138",
-    "title": "工业富联2026年员工持股计划完成股票购买",
-    "officialDisclosureDate": "2026-12-01",
-    "eventDate": "2026-11-27",
-    "checkedAt": "2026-11-30T12:32:47.603Z",
-    "source": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225695742.PDF",
-    "summary": "公司公告确认，截至11月27日，员工持股计划通过二级市场合计购入49,727,617股，占总股本0.25%，均价40.20元/股，成交金额约19.99亿元（不含交易费用）。持有股份按公告安排分三期解锁。此次披露确认员工持股计划已执行完毕，长期价值与估值结论维持待核验。"
-  }
+  "verifiedEvents": [
+    {
+      "announcementId": "2026-060",
+      "symbol": "sh601138",
+      "title": "工业富联2026年员工持股计划完成股票购买",
+      "officialDisclosureDate": "2026-12-01",
+      "eventDate": "2026-11-27",
+      "checkedAt": "2026-11-30T12:32:47.603Z",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225695742.PDF",
+      "summary": "公司公告确认，截至11月27日，员工持股计划通过二级市场合计购入49,727,617股，占总股本0.25%，均价40.20元/股，成交金额约19.99亿元（不含交易费用）。持有股份按公告安排分三期解锁。此次披露确认员工持股计划已执行完毕，长期价值与估值结论维持待核验。"
+    },
+    {
+      "announcementId": "2026-086",
+      "symbol": "sz002463",
+      "title": "沪电股份披露11月末回购进展",
+      "officialDisclosureDate": "2026-12-01",
+      "eventDate": "2026-11-30",
+      "checkedAt": "2026-11-30T12:34:09.317Z",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-12-01/1225696183.PDF",
+      "summary": "截至11月30日，公司累计回购411,900股，占总股本0.02%，成交3,387.90万元（不含交易费用）。5亿至10亿元回购方案仍在实施。"
+    },
+    {
+      "announcementId": "2026-1130-047",
+      "symbol": "sz002463",
+      "title": "沪电股份11月30日机构调研",
+      "officialDisclosureDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "checkedAt": "2026-11-30T12:34:09.317Z",
+      "source": "https://pdf.dfcfw.com/pdf/H2_AN202611301832215099_1.pdf",
+      "summary": "公司称1.6T交换机配套PCB已批量出货、224Gbps核心产品已小批量供货，泰国子公司前三季度扭亏。客户集中、后续订单兑现、扩产现金回报及估值仍待核验。"
+    }
+  ]
 }
