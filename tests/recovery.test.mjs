@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-const snapshot=JSON.parse(readFileSync(new URL('../worker/snapshot.json',import.meta.url),'utf8'));
+const snapshot=JSON.parse(readFileSync(new URL('./fixtures/snapshot-20261109.json',import.meta.url),'utf8'));
 const source=readFileSync(new URL('../worker/dashboard.js',import.meta.url),'utf8').replace('const initialSnapshot = null;','const initialSnapshot = '+JSON.stringify(snapshot)+';');
 const {history,stocks,technical,swingCandidates,amountSummary}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
 const realFetch=globalThis.fetch,realNow=Date.now;let now=Date.parse('2026-10-08T11:40:00+08:00'),calls=0;

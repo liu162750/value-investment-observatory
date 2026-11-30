@@ -1,0 +1,326 @@
+{
+  "checkedAt": "2026-11-30T08:30:18.267Z",
+  "results": {
+    "sh600312": {
+      "policyId": "swing-atr-four-tier-20261112",
+      "asOf": "2026-11-30T08:30:18.267Z",
+      "dataDate": "2026-11-30",
+      "referenceDate": "2026-11-30",
+      "referencePrice": 22.52,
+      "atr20": 0.8634999999999996,
+      "trend": "上升趋势",
+      "ma5": 22.34,
+      "ma20": 21.74,
+      "ma60": 20.55,
+      "signalDate": "2026-11-30",
+      "signalClose": 22.52,
+      "signalMA5": 22.34,
+      "low5": 21.35,
+      "low10": 21.28,
+      "low20": 20.37,
+      "low60": 18.36,
+      "high20": 23.9,
+      "possibleLimitUp": false,
+      "limitUpConfirmation": null,
+      "levels": [
+        [
+          20.37,
+          20.37
+        ],
+        [
+          19.51,
+          19.51
+        ],
+        [
+          23.9,
+          23.9
+        ],
+        [
+          25.1,
+          25.1
+        ]
+      ],
+      "bands": [
+        {
+          "low": 20.37,
+          "high": 20.37,
+          "note": "近20日低点"
+        },
+        {
+          "low": 19.51,
+          "high": 19.51,
+          "note": "近20日低点减1ATR"
+        },
+        {
+          "low": 23.9,
+          "high": 23.9,
+          "note": "近20日高点"
+        },
+        {
+          "low": 25.1,
+          "high": 25.1,
+          "note": "近20日高点加1ATR与上浮5%取较高"
+        }
+      ],
+      "status": "adopted",
+      "nextScheduled": "2026-12-02 16:30",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600312,day,,,640,qfq",
+      "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
+      "barCount": 641
+    },
+    "sz002156": {
+      "policyId": "swing-atr-four-tier-20261112",
+      "asOf": "2026-11-30T08:30:18.267Z",
+      "dataDate": "2026-11-30",
+      "referenceDate": "2026-11-30",
+      "referencePrice": 44.14,
+      "atr20": 3.2060000000000004,
+      "trend": "下降趋势",
+      "ma5": 39.22,
+      "ma20": 42.49,
+      "ma60": 50.44,
+      "signalDate": "2026-11-30",
+      "signalClose": 44.14,
+      "signalMA5": 39.22,
+      "low5": 35.89,
+      "low10": 35.89,
+      "low20": 35.89,
+      "low60": 35.89,
+      "high20": 50.49,
+      "possibleLimitUp": true,
+      "limitUpConfirmation": {
+        "status": "pending",
+        "date": null,
+        "close": null
+      },
+      "levels": [
+        [
+          42.54,
+          42.54
+        ],
+        [
+          39.33,
+          39.33
+        ],
+        [
+          48.95,
+          48.95
+        ],
+        [
+          53.76,
+          53.76
+        ]
+      ],
+      "bands": [
+        {
+          "low": 42.54,
+          "high": 42.54,
+          "note": "近5日低点与复盘收盘减0.5ATR取较高"
+        },
+        {
+          "low": 39.33,
+          "high": 39.33,
+          "note": "近10日低点与复盘收盘减1.5ATR取较高"
+        },
+        {
+          "low": 48.95,
+          "high": 48.95,
+          "note": "买①加2ATR与复盘收盘加1ATR取较高"
+        },
+        {
+          "low": 53.76,
+          "high": 53.76,
+          "note": "买②加4ATR与卖①加1.5ATR取较高"
+        }
+      ],
+      "status": "adopted",
+      "nextScheduled": "2026-12-02 16:30",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002156,day,,,640,qfq",
+      "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
+      "barCount": 641
+    },
+    "sh601138": {
+      "policyId": "swing-atr-four-tier-20261112",
+      "asOf": "2026-11-30T08:30:18.267Z",
+      "dataDate": "2026-11-30",
+      "referenceDate": "2026-11-30",
+      "referencePrice": 45.79,
+      "atr20": 2.8000000000000003,
+      "trend": "下降趋势",
+      "ma5": 42.42,
+      "ma20": 41.11,
+      "ma60": 51.28,
+      "signalDate": "2026-11-30",
+      "signalClose": 45.79,
+      "signalMA5": 42.42,
+      "low5": 39.5,
+      "low10": 35.01,
+      "low20": 35.01,
+      "low60": 35.01,
+      "high20": 46.49,
+      "possibleLimitUp": false,
+      "limitUpConfirmation": null,
+      "levels": [
+        [
+          44.39,
+          44.39
+        ],
+        [
+          41.59,
+          41.59
+        ],
+        [
+          49.99,
+          49.99
+        ],
+        [
+          54.19,
+          54.19
+        ]
+      ],
+      "bands": [
+        {
+          "low": 44.39,
+          "high": 44.39,
+          "note": "近5日低点与复盘收盘减0.5ATR取较高"
+        },
+        {
+          "low": 41.59,
+          "high": 41.59,
+          "note": "近10日低点与复盘收盘减1.5ATR取较高"
+        },
+        {
+          "low": 49.99,
+          "high": 49.99,
+          "note": "买①加2ATR与复盘收盘加1ATR取较高"
+        },
+        {
+          "low": 54.19,
+          "high": 54.19,
+          "note": "买②加4ATR与卖①加1.5ATR取较高"
+        }
+      ],
+      "status": "adopted",
+      "nextScheduled": "2026-12-02 16:30",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601138,day,,,640,qfq",
+      "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
+      "barCount": 641
+    },
+    "sz002463": {
+      "policyId": "swing-atr-four-tier-20261112",
+      "asOf": "2026-11-30T08:30:18.267Z",
+      "dataDate": "2026-11-30",
+      "referenceDate": "2026-11-30",
+      "referencePrice": 95.9,
+      "atr20": 7.3515,
+      "trend": "下降趋势",
+      "ma5": 85.96,
+      "ma20": 82.03,
+      "ma60": 104.43,
+      "signalDate": "2026-11-30",
+      "signalClose": 95.9,
+      "signalMA5": 85.96,
+      "low5": 79.31,
+      "low10": 71.77,
+      "low20": 71.77,
+      "low60": 71.77,
+      "high20": 96.07,
+      "possibleLimitUp": false,
+      "limitUpConfirmation": null,
+      "levels": [
+        [
+          92.22,
+          92.22
+        ],
+        [
+          84.87,
+          84.87
+        ],
+        [
+          106.92,
+          106.92
+        ],
+        [
+          117.95,
+          117.95
+        ]
+      ],
+      "bands": [
+        {
+          "low": 92.22,
+          "high": 92.22,
+          "note": "近5日低点与复盘收盘减0.5ATR取较高"
+        },
+        {
+          "low": 84.87,
+          "high": 84.87,
+          "note": "近10日低点与复盘收盘减1.5ATR取较高"
+        },
+        {
+          "low": 106.92,
+          "high": 106.92,
+          "note": "买①加2ATR与复盘收盘加1ATR取较高"
+        },
+        {
+          "low": 117.95,
+          "high": 117.95,
+          "note": "买②加4ATR与卖①加1.5ATR取较高"
+        }
+      ],
+      "status": "adopted",
+      "nextScheduled": "2026-12-02 16:30",
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002463,day,,,640,qfq",
+      "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
+      "barCount": 641
+    }
+  },
+  "announcements": {
+    "sh600312": {
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=600312",
+      "newNotices": []
+    },
+    "sz002156": {
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=002156",
+      "newNotices": []
+    },
+    "sh601138": {
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=601138",
+      "newNotices": [
+        {
+          "title": "工业富联:富士康工业互联网股份有限公司关于2026年员工持股计划完成股票购买的公告",
+          "date": "2026-12-01 00:00:00",
+          "id": "AN202611301832212021"
+        }
+      ]
+    },
+    "sz002463": {
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=002463",
+      "newNotices": []
+    }
+  },
+  "weekly": {
+    "policyId": "weekly-ma10-ma20-three-state-v1",
+    "status": "weak",
+    "passed": false,
+    "asOf": "2026-11-30",
+    "checkedAt": "2026-11-30T08:30:18.267Z",
+    "dataDate": "2026-11-27",
+    "indexClose": 3606.49,
+    "ma10": 3697.3939999999993,
+    "ma20": 3791.9625000000005,
+    "maxTotalWeight": 0.6,
+    "maxSingleWeight": 0.18,
+    "allowedBuyTiers": [
+      0
+    ],
+    "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001,week,,,40,qfq"
+  },
+  "monthly": {
+    "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001,month,,,45,qfq",
+    "dataDate": "2026-10-30",
+    "count": 20,
+    "average": 3812.022,
+    "close": 3599.02,
+    "passed": false
+  }
+}

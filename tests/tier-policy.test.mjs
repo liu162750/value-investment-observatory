@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {priceReview,POLICY} from '../scripts/mon-wed-policy.mjs';
-const snapshot=JSON.parse(readFileSync(new URL('../worker/snapshot.json',import.meta.url),'utf8'));
+const snapshot=JSON.parse(readFileSync(new URL('./fixtures/snapshot-20261109.json',import.meta.url),'utf8'));
 assert.equal(POLICY,'swing-atr-four-tier-20261112');
 const recent={
  sh600312:[[21.25,21.23,21.35,20.95],[21.23,20.87,21.26,20.8]],

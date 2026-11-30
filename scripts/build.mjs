@@ -27,7 +27,7 @@ for(const stock of snapshot.stocks){
  stock.sellReview={status:'pending',levels:[null,null]};stock.sellReference=null;
  stock.levelDate='待核验';stock.levelType='新规则档位待核验';
 }
-snapshot.marketGate.weekly={status:'pending',passed:null,reason:'等待本次完整周线复核'};
+snapshot.marketGate.weekly ??= {status:'pending',passed:null,reason:'等待本次完整周线复核'};
 const accounts=JSON.parse(process.env.SERVER_ACCOUNTS_JSON || '[]');
 const overrides=JSON.parse(process.env.SERVER_ACCOUNT_OVERRIDES_JSON || '[]');
 for(const patch of overrides){

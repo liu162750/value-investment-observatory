@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-09T08:35:27.583Z",
-  "date": "2026-11-09",
+  "generated": "2026-11-30T08:30:45.339Z",
+  "date": "2026-11-30",
   "market": [
     {
       "symbol": "sh000001",
@@ -4192,143 +4192,23 @@
       "report": "https://static.cninfo.com.cn/finalpage/2026-08-20/1225483266.PDF",
       "levels": [
         [
-          19.53,
-          19.53
+          20.37,
+          20.37
         ],
         [
-          18.6,
-          18.6
+          19.51,
+          19.51
         ],
         [
-          22.08,
-          22.08
+          23.9,
+          23.9
         ],
         [
-          23.18,
-          23.18
+          25.1,
+          25.1
         ]
       ],
       "rows": [
-        {
-          "date": "2025-10-29",
-          "open": 16.805,
-          "close": 17.835,
-          "high": 18.065,
-          "low": 16.805,
-          "volume": 543580
-        },
-        {
-          "date": "2025-10-30",
-          "open": 17.835,
-          "close": 17.345,
-          "high": 17.885,
-          "low": 17.225,
-          "volume": 319120
-        },
-        {
-          "date": "2025-10-31",
-          "open": 17.435,
-          "close": 17.275,
-          "high": 17.695,
-          "low": 17.125,
-          "volume": 308419
-        },
-        {
-          "date": "2025-11-03",
-          "open": 17.325,
-          "close": 17.615,
-          "high": 17.815,
-          "low": 17.225,
-          "volume": 391855
-        },
-        {
-          "date": "2025-11-04",
-          "open": 17.715,
-          "close": 17.585,
-          "high": 18.275,
-          "low": 17.495,
-          "volume": 478978
-        },
-        {
-          "date": "2025-11-05",
-          "open": 17.115,
-          "close": 18.615,
-          "high": 18.855,
-          "low": 17.115,
-          "volume": 936264
-        },
-        {
-          "date": "2025-11-06",
-          "open": 18.625,
-          "close": 18.965,
-          "high": 19.695,
-          "low": 18.615,
-          "volume": 1051535
-        },
-        {
-          "date": "2025-11-07",
-          "open": 18.925,
-          "close": 19.065,
-          "high": 19.495,
-          "low": 18.805,
-          "volume": 656410
-        },
-        {
-          "date": "2025-11-10",
-          "open": 19.345,
-          "close": 18.865,
-          "high": 19.475,
-          "low": 18.695,
-          "volume": 438742
-        },
-        {
-          "date": "2025-11-11",
-          "open": 19.065,
-          "close": 18.805,
-          "high": 19.495,
-          "low": 18.695,
-          "volume": 359339
-        },
-        {
-          "date": "2025-11-12",
-          "open": 18.615,
-          "close": 17.985,
-          "high": 18.645,
-          "low": 17.855,
-          "volume": 410606
-        },
-        {
-          "date": "2025-11-13",
-          "open": 17.855,
-          "close": 18.185,
-          "high": 18.335,
-          "low": 17.835,
-          "volume": 251781
-        },
-        {
-          "date": "2025-11-14",
-          "open": 18.065,
-          "close": 17.565,
-          "high": 18.065,
-          "low": 17.555,
-          "volume": 322159
-        },
-        {
-          "date": "2025-11-17",
-          "open": 17.625,
-          "close": 17.595,
-          "high": 17.745,
-          "low": 17.325,
-          "volume": 237352
-        },
-        {
-          "date": "2025-11-18",
-          "open": 17.645,
-          "close": 17.115,
-          "high": 17.645,
-          "low": 16.985,
-          "volume": 305385
-        },
         {
           "date": "2025-11-19",
           "open": 17.185,
@@ -6208,13 +6088,132 @@
           "high": 22.04,
           "low": 21.13,
           "volume": 181695
+        },
+        {
+          "date": "2026-11-10",
+          "open": 21.25,
+          "close": 21.23,
+          "high": 21.35,
+          "low": 20.95,
+          "volume": 120274
+        },
+        {
+          "date": "2026-11-11",
+          "open": 21.23,
+          "close": 20.87,
+          "high": 21.26,
+          "low": 20.8,
+          "volume": 150150
+        },
+        {
+          "date": "2026-11-12",
+          "open": 20.87,
+          "close": 20.5,
+          "high": 20.96,
+          "low": 20.44,
+          "volume": 152546
+        },
+        {
+          "date": "2026-11-13",
+          "open": 20.46,
+          "close": 20.75,
+          "high": 21.33,
+          "low": 20.37,
+          "volume": 155336
+        },
+        {
+          "date": "2026-11-16",
+          "open": 20.7,
+          "close": 21.93,
+          "high": 22.26,
+          "low": 20.56,
+          "volume": 411126
+        },
+        {
+          "date": "2026-11-17",
+          "open": 22.1,
+          "close": 21.93,
+          "high": 22.51,
+          "low": 21.77,
+          "volume": 345900
+        },
+        {
+          "date": "2026-11-18",
+          "open": 22.04,
+          "close": 22.11,
+          "high": 22.46,
+          "low": 21.81,
+          "volume": 229872
+        },
+        {
+          "date": "2026-11-19",
+          "open": 21.94,
+          "close": 22.29,
+          "high": 22.58,
+          "low": 21.93,
+          "volume": 256983
+        },
+        {
+          "date": "2026-11-20",
+          "open": 22.11,
+          "close": 21.9,
+          "high": 22.7,
+          "low": 21.71,
+          "volume": 332890
+        },
+        {
+          "date": "2026-11-23",
+          "open": 21.81,
+          "close": 21.95,
+          "high": 22.15,
+          "low": 21.28,
+          "volume": 223156
+        },
+        {
+          "date": "2026-11-24",
+          "open": 21.93,
+          "close": 22.56,
+          "high": 22.77,
+          "low": 21.35,
+          "volume": 306222
+        },
+        {
+          "date": "2026-11-25",
+          "open": 22.4,
+          "close": 21.93,
+          "high": 22.4,
+          "low": 21.81,
+          "volume": 186568
+        },
+        {
+          "date": "2026-11-26",
+          "open": 21.89,
+          "close": 22.11,
+          "high": 22.45,
+          "low": 21.8,
+          "volume": 138884
+        },
+        {
+          "date": "2026-11-27",
+          "open": 22.1,
+          "close": 22.56,
+          "high": 22.63,
+          "low": 21.66,
+          "volume": 237202
+        },
+        {
+          "date": "2026-11-30",
+          "open": 23.1,
+          "close": 22.52,
+          "high": 23.9,
+          "low": 21.99,
+          "volume": 494627
         }
       ],
       "quote": {
-        "price": 21.18,
-        "time": "2026-11-09 15:00:00",
-        "source": "腾讯财经日K收盘",
-        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600312,day,,,600,qfq"
+        "price": 22.52,
+        "previousClose": 22.56,
+        "time": "2026-11-30 15:00:00"
       },
       "tech": {
         "date": "2026-10-23",
@@ -6225,27 +6224,27 @@
         "state": "相对较强",
         "volumeRatio": 1.8764995013380583
       },
-      "levelDate": "2026-11-09",
+      "levelDate": "2026-11-30",
       "levelType": "上升趋势回踩 / 下降趋势收盘企稳 · 周一/周三复核 · 触价不等于成交",
       "distances": [
         {
-          "delta": -1.6499999999999986,
-          "pct": -7.790368271954668,
+          "delta": -2.1499999999999986,
+          "pct": -9.547069271758431,
           "inside": false
         },
         {
-          "delta": -2.5799999999999983,
-          "pct": -12.1813031161473,
+          "delta": -3.009999999999998,
+          "pct": -13.365896980461804,
           "inside": false
         },
         {
-          "delta": 0.8999999999999986,
-          "pct": 4.249291784702542,
+          "delta": 1.379999999999999,
+          "pct": 6.127886323268202,
           "inside": false
         },
         {
-          "delta": 2,
-          "pct": 9.442870632672333,
+          "delta": 2.580000000000002,
+          "pct": 11.456483126110133,
           "inside": false
         }
       ],
@@ -6312,95 +6311,96 @@
       "mediaNews": [],
       "mediaError": true,
       "sellReference": {
-        "price": 21.18,
-        "asOf": "2026-11-09",
+        "price": 22.52,
+        "asOf": "2026-11-30",
         "source": "最近复核日收盘基准，非持仓成本"
       },
       "historyStale": false,
       "sellReview": {
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "policy": "ma60-trend-final-20261104",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "policy": "swing-atr-four-tier-20261112",
         "levels": [
           [
-            22.08,
-            22.08
+            23.9,
+            23.9
           ],
           [
-            23.18,
-            23.18
+            25.1,
+            25.1
           ]
         ],
         "status": "adopted"
       },
       "levelReview": {
-        "policyId": "ma60-trend-final-20261104",
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "referenceDate": "2026-11-09",
-        "referencePrice": 21.18,
-        "atr20": 0.8099999999999994,
+        "policyId": "swing-atr-four-tier-20261112",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "referenceDate": "2026-11-30",
+        "referencePrice": 22.52,
+        "atr20": 0.8634999999999996,
         "trend": "上升趋势",
-        "ma5": 21.54,
-        "ma20": 21.02,
-        "ma60": 20.01,
-        "signalDate": "2026-11-09",
-        "signalClose": 21.18,
-        "signalMA5": 21.54,
+        "ma5": 22.34,
+        "ma20": 21.74,
+        "ma60": 20.55,
+        "signalDate": "2026-11-30",
+        "signalClose": 22.52,
+        "signalMA5": 22.34,
+        "low5": 21.35,
+        "low10": 21.28,
+        "low20": 20.37,
         "low60": 18.36,
-        "lowAnchor": 18.6,
-        "anchorDate": "2026-11-09",
-        "high20": 22.08,
+        "high20": 23.9,
         "possibleLimitUp": false,
         "limitUpConfirmation": null,
         "levels": [
           [
-            19.53,
-            19.53
+            20.37,
+            20.37
           ],
           [
-            18.6,
-            18.6
+            19.51,
+            19.51
           ],
           [
-            22.08,
-            22.08
+            23.9,
+            23.9
           ],
           [
-            23.18,
-            23.18
+            25.1,
+            25.1
           ]
         ],
         "bands": [
           {
-            "low": 19.53,
-            "high": 19.53,
-            "note": "确认前低计算"
+            "low": 20.37,
+            "high": 20.37,
+            "note": "近20日低点"
           },
           {
-            "low": 18.6,
-            "high": 18.6,
-            "note": "确认前低计算"
+            "low": 19.51,
+            "high": 19.51,
+            "note": "近20日低点减1ATR"
           },
           {
-            "low": 22.08,
-            "high": 22.08,
-            "note": "近20日最高价"
+            "low": 23.9,
+            "high": 23.9,
+            "note": "近20日高点"
           },
           {
-            "low": 23.18,
-            "high": 23.18,
-            "note": "平高确认档"
+            "low": 25.1,
+            "high": 25.1,
+            "note": "近20日高点加1ATR与上浮5%取较高"
           }
         ],
         "status": "adopted",
-        "nextScheduled": "2026-11-11 16:30",
-        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600312,day,,,600,qfq",
-        "reason": "复盘收盘与MA60比较；下降趋势买①需完整收盘站上MA5，涨停次日复核；价格条件不等于成交或账户许可",
+        "nextScheduled": "2026-12-02 16:30",
+        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600312,day,,,640,qfq",
+        "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
         "marketGate": {
           "policyId": "completed-month-ma20-v1",
-          "asOf": "2026-11-09",
-          "checkedAt": "2026-11-09T08:35:27.583Z",
+          "asOf": "2026-11-30",
+          "checkedAt": "2026-11-30T08:30:45.339Z",
           "dataDate": "2026-10-30",
           "lastCompleteMonth": "2026-10-30",
           "monthCount": 20,
@@ -6413,12 +6413,12 @@
             "policyId": "weekly-ma10-ma20-three-state-v1",
             "status": "weak",
             "passed": false,
-            "asOf": "2026-11-09",
-            "checkedAt": "2026-11-09T08:35:27.583Z",
-            "dataDate": "2026-11-06",
-            "indexClose": 3649.18,
-            "ma10": 3792.941,
-            "ma20": 3856.5840000000003,
+            "asOf": "2026-11-30",
+            "checkedAt": "2026-11-30T08:30:45.339Z",
+            "dataDate": "2026-11-27",
+            "indexClose": 3606.49,
+            "ma10": 3697.3939999999993,
+            "ma20": 3791.9625000000005,
             "maxTotalWeight": 0.6,
             "maxSingleWeight": 0.18,
             "allowedBuyTiers": [
@@ -6436,7 +6436,7 @@
         "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh600312,day,,,320,qfq",
         "scope": "只读状态检查；未重算采用档位"
       },
-      "price": 21.18
+      "price": 22.52
     },
     {
       "symbol": "sz002156",
@@ -6448,143 +6448,23 @@
       "report": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-29/072fbc43-caef-4b31-bf0e-ee19d9fa0459.PDF",
       "levels": [
         [
-          43.17,
-          43.17
+          42.54,
+          42.54
         ],
         [
-          41.91,
-          41.91
+          39.33,
+          39.33
         ],
         [
-          45.67,
-          45.67
+          48.95,
+          48.95
         ],
         [
-          55.74,
-          55.74
+          53.76,
+          53.76
         ]
       ],
       "rows": [
-        {
-          "date": "2025-10-29",
-          "open": 44.059,
-          "close": 44.519,
-          "high": 45.169,
-          "low": 43.669,
-          "volume": 1110286
-        },
-        {
-          "date": "2025-10-30",
-          "open": 44.859,
-          "close": 44.599,
-          "high": 46.259,
-          "low": 44.069,
-          "volume": 1394267
-        },
-        {
-          "date": "2025-10-31",
-          "open": 43.679,
-          "close": 42.369,
-          "high": 43.999,
-          "low": 42.329,
-          "volume": 1129984
-        },
-        {
-          "date": "2025-11-03",
-          "open": 41.919,
-          "close": 41.659,
-          "high": 42.329,
-          "low": 40.149,
-          "volume": 895860
-        },
-        {
-          "date": "2025-11-04",
-          "open": 41.659,
-          "close": 40.799,
-          "high": 42.399,
-          "low": 40.489,
-          "volume": 680738
-        },
-        {
-          "date": "2025-11-05",
-          "open": 39.429,
-          "close": 40.079,
-          "high": 40.319,
-          "low": 39.219,
-          "volume": 673119
-        },
-        {
-          "date": "2025-11-06",
-          "open": 40.619,
-          "close": 41.539,
-          "high": 41.919,
-          "low": 40.289,
-          "volume": 825028
-        },
-        {
-          "date": "2025-11-07",
-          "open": 40.419,
-          "close": 40.099,
-          "high": 40.779,
-          "low": 39.939,
-          "volume": 604320
-        },
-        {
-          "date": "2025-11-10",
-          "open": 40.219,
-          "close": 40.059,
-          "high": 40.799,
-          "low": 39.419,
-          "volume": 552807
-        },
-        {
-          "date": "2025-11-11",
-          "open": 40.479,
-          "close": 38.719,
-          "high": 40.679,
-          "low": 38.639,
-          "volume": 669161
-        },
-        {
-          "date": "2025-11-12",
-          "open": 38.259,
-          "close": 38.749,
-          "high": 38.999,
-          "low": 37.429,
-          "volume": 555228
-        },
-        {
-          "date": "2025-11-13",
-          "open": 39.419,
-          "close": 39.219,
-          "high": 40.079,
-          "low": 38.979,
-          "volume": 620373
-        },
-        {
-          "date": "2025-11-14",
-          "open": 38.249,
-          "close": 37.699,
-          "high": 38.519,
-          "low": 37.699,
-          "volume": 530508
-        },
-        {
-          "date": "2025-11-17",
-          "open": 37.469,
-          "close": 37.469,
-          "high": 38.149,
-          "low": 37.189,
-          "volume": 369544
-        },
-        {
-          "date": "2025-11-18",
-          "open": 37.389,
-          "close": 37.709,
-          "high": 38.199,
-          "low": 37.119,
-          "volume": 414559
-        },
         {
           "date": "2025-11-19",
           "open": 37.329,
@@ -8464,13 +8344,132 @@
           "high": 44.85,
           "low": 43.18,
           "volume": 582786
+        },
+        {
+          "date": "2026-11-10",
+          "open": 46.38,
+          "close": 44.5,
+          "high": 46.98,
+          "low": 44.34,
+          "volume": 691681
+        },
+        {
+          "date": "2026-11-11",
+          "open": 44.48,
+          "close": 45.9,
+          "high": 46.15,
+          "low": 44.11,
+          "volume": 825667
+        },
+        {
+          "date": "2026-11-12",
+          "open": 47,
+          "close": 48.36,
+          "high": 50.49,
+          "low": 46.76,
+          "volume": 1920571
+        },
+        {
+          "date": "2026-11-13",
+          "open": 49.31,
+          "close": 46.5,
+          "high": 50.29,
+          "low": 46.11,
+          "volume": 1402207
+        },
+        {
+          "date": "2026-11-16",
+          "open": 44.84,
+          "close": 43.82,
+          "high": 46.84,
+          "low": 43.32,
+          "volume": 943074
+        },
+        {
+          "date": "2026-11-17",
+          "open": 43.05,
+          "close": 43.93,
+          "high": 45.4,
+          "low": 43.05,
+          "volume": 915761
+        },
+        {
+          "date": "2026-11-18",
+          "open": 44.36,
+          "close": 43.64,
+          "high": 44.76,
+          "low": 43.05,
+          "volume": 718831
+        },
+        {
+          "date": "2026-11-19",
+          "open": 43.4,
+          "close": 44.08,
+          "high": 44.93,
+          "low": 42.7,
+          "volume": 796053
+        },
+        {
+          "date": "2026-11-20",
+          "open": 40.59,
+          "close": 39.67,
+          "high": 41,
+          "low": 39.67,
+          "volume": 1001465
+        },
+        {
+          "date": "2026-11-23",
+          "open": 36.88,
+          "close": 40.16,
+          "high": 40.56,
+          "low": 36.88,
+          "volume": 914746
+        },
+        {
+          "date": "2026-11-24",
+          "open": 42,
+          "close": 39.34,
+          "high": 42.39,
+          "low": 39.22,
+          "volume": 878674
+        },
+        {
+          "date": "2026-11-25",
+          "open": 38.03,
+          "close": 36.01,
+          "high": 38.66,
+          "low": 36.01,
+          "volume": 710236
+        },
+        {
+          "date": "2026-11-26",
+          "open": 36.72,
+          "close": 36.48,
+          "high": 37.47,
+          "low": 35.89,
+          "volume": 597554
+        },
+        {
+          "date": "2026-11-27",
+          "open": 36.73,
+          "close": 40.13,
+          "high": 40.13,
+          "low": 36.62,
+          "volume": 947056
+        },
+        {
+          "date": "2026-11-30",
+          "open": 41.8,
+          "close": 44.14,
+          "high": 44.14,
+          "low": 41,
+          "volume": 1418378
         }
       ],
       "quote": {
-        "price": 43.21,
-        "time": "2026-11-09 15:00:00",
-        "source": "腾讯财经日K收盘",
-        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002156,day,,,600,qfq"
+        "price": 44.14,
+        "previousClose": 40.13,
+        "time": "2026-11-30 15:00:00"
       },
       "tech": {
         "date": "2026-10-23",
@@ -8481,27 +8480,27 @@
         "state": "偏弱",
         "volumeRatio": 1.2682093335976223
       },
-      "levelDate": "2026-11-09",
+      "levelDate": "2026-11-30",
       "levelType": "上升趋势回踩 / 下降趋势收盘企稳 · 周一/周三复核 · 触价不等于成交",
       "distances": [
         {
-          "delta": -0.03999999999999915,
-          "pct": -0.09257116408238636,
+          "delta": -1.6000000000000014,
+          "pct": -3.624830086089718,
           "inside": false
         },
         {
-          "delta": -1.3000000000000043,
-          "pct": -3.008562832677631,
+          "delta": -4.810000000000002,
+          "pct": -10.897145446307208,
           "inside": false
         },
         {
-          "delta": 2.460000000000001,
-          "pct": 5.693126591066885,
+          "delta": 4.810000000000002,
+          "pct": 10.897145446307208,
           "inside": false
         },
         {
-          "delta": 12.530000000000001,
-          "pct": 28.99791714880815,
+          "delta": 9.619999999999997,
+          "pct": 21.794290892614402,
           "inside": false
         }
       ],
@@ -8568,95 +8567,100 @@
       "mediaNews": [],
       "mediaError": true,
       "sellReference": {
-        "price": 43.21,
-        "asOf": "2026-11-09",
+        "price": 44.14,
+        "asOf": "2026-11-30",
         "source": "最近复核日收盘基准，非持仓成本"
       },
       "historyStale": false,
       "sellReview": {
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "policy": "ma60-trend-final-20261104",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "policy": "swing-atr-four-tier-20261112",
         "levels": [
           [
-            45.67,
-            45.67
+            48.95,
+            48.95
           ],
           [
-            55.74,
-            55.74
+            53.76,
+            53.76
           ]
         ],
         "status": "adopted"
       },
       "levelReview": {
-        "policyId": "ma60-trend-final-20261104",
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "referenceDate": "2026-11-09",
-        "referencePrice": 43.21,
-        "atr20": 2.927,
+        "policyId": "swing-atr-four-tier-20261112",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "referenceDate": "2026-11-30",
+        "referencePrice": 44.14,
+        "atr20": 3.2060000000000004,
         "trend": "下降趋势",
-        "ma5": 42.64,
-        "ma20": 45.67,
-        "ma60": 55.74,
-        "signalDate": "2026-11-09",
-        "signalClose": 43.21,
-        "signalMA5": 42.64,
-        "low60": 38.22,
-        "lowAnchor": null,
-        "anchorDate": null,
-        "high20": 54.75,
-        "possibleLimitUp": false,
-        "limitUpConfirmation": null,
+        "ma5": 39.22,
+        "ma20": 42.49,
+        "ma60": 50.44,
+        "signalDate": "2026-11-30",
+        "signalClose": 44.14,
+        "signalMA5": 39.22,
+        "low5": 35.89,
+        "low10": 35.89,
+        "low20": 35.89,
+        "low60": 35.89,
+        "high20": 50.49,
+        "possibleLimitUp": true,
+        "limitUpConfirmation": {
+          "status": "pending",
+          "date": null,
+          "close": null
+        },
         "levels": [
           [
-            43.17,
-            43.17
+            42.54,
+            42.54
           ],
           [
-            41.91,
-            41.91
+            39.33,
+            39.33
           ],
           [
-            45.67,
-            45.67
+            48.95,
+            48.95
           ],
           [
-            55.74,
-            55.74
+            53.76,
+            53.76
           ]
         ],
         "bands": [
           {
-            "low": 43.17,
-            "high": 43.17,
-            "note": "近60日低点与复盘收盘计算"
+            "low": 42.54,
+            "high": 42.54,
+            "note": "近5日低点与复盘收盘减0.5ATR取较高"
           },
           {
-            "low": 41.91,
-            "high": 41.91,
-            "note": "近60日低点与复盘收盘计算"
+            "low": 39.33,
+            "high": 39.33,
+            "note": "近10日低点与复盘收盘减1.5ATR取较高"
           },
           {
-            "low": 45.67,
-            "high": 45.67,
-            "note": "MA20"
+            "low": 48.95,
+            "high": 48.95,
+            "note": "买①加2ATR与复盘收盘加1ATR取较高"
           },
           {
-            "low": 55.74,
-            "high": 55.74,
-            "note": "MA60"
+            "low": 53.76,
+            "high": 53.76,
+            "note": "买②加4ATR与卖①加1.5ATR取较高"
           }
         ],
         "status": "adopted",
-        "nextScheduled": "2026-11-11 16:30",
-        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002156,day,,,600,qfq",
-        "reason": "复盘收盘与MA60比较；下降趋势买①需完整收盘站上MA5，涨停次日复核；价格条件不等于成交或账户许可",
+        "nextScheduled": "2026-12-02 16:30",
+        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002156,day,,,640,qfq",
+        "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
         "marketGate": {
           "policyId": "completed-month-ma20-v1",
-          "asOf": "2026-11-09",
-          "checkedAt": "2026-11-09T08:35:27.583Z",
+          "asOf": "2026-11-30",
+          "checkedAt": "2026-11-30T08:30:45.339Z",
           "dataDate": "2026-10-30",
           "lastCompleteMonth": "2026-10-30",
           "monthCount": 20,
@@ -8669,12 +8673,12 @@
             "policyId": "weekly-ma10-ma20-three-state-v1",
             "status": "weak",
             "passed": false,
-            "asOf": "2026-11-09",
-            "checkedAt": "2026-11-09T08:35:27.583Z",
-            "dataDate": "2026-11-06",
-            "indexClose": 3649.18,
-            "ma10": 3792.941,
-            "ma20": 3856.5840000000003,
+            "asOf": "2026-11-30",
+            "checkedAt": "2026-11-30T08:30:45.339Z",
+            "dataDate": "2026-11-27",
+            "indexClose": 3606.49,
+            "ma10": 3697.3939999999993,
+            "ma20": 3791.9625000000005,
             "maxTotalWeight": 0.6,
             "maxSingleWeight": 0.18,
             "allowedBuyTiers": [
@@ -8697,7 +8701,7 @@
         "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002156,day,,,320,qfq",
         "scope": "只读状态检查；未重算采用档位"
       },
-      "price": 43.21
+      "price": 44.14
     },
     {
       "symbol": "sh601138",
@@ -8709,143 +8713,23 @@
       "report": "https://static.cninfo.com.cn/finalpage/2026-08-12/1225468066.PDF",
       "levels": [
         [
-          42.53,
-          42.53
+          44.39,
+          44.39
         ],
         [
-          41.29,
-          41.29
+          41.59,
+          41.59
         ],
         [
-          46.47,
-          46.47
+          49.99,
+          49.99
         ],
         [
-          57.2,
-          57.2
+          54.19,
+          54.19
         ]
       ],
       "rows": [
-        {
-          "date": "2025-10-29",
-          "open": 77.14,
-          "close": 79.82,
-          "high": 80.41,
-          "low": 76.92,
-          "volume": 1991939
-        },
-        {
-          "date": "2025-10-30",
-          "open": 79.02,
-          "close": 76.99,
-          "high": 82.9,
-          "low": 76.72,
-          "volume": 2408910
-        },
-        {
-          "date": "2025-10-31",
-          "open": 76.97,
-          "close": 71.02,
-          "high": 77.69,
-          "low": 70.52,
-          "volume": 2462987
-        },
-        {
-          "date": "2025-11-03",
-          "open": 69.38,
-          "close": 73.91,
-          "high": 75.02,
-          "low": 69.23,
-          "volume": 2143326
-        },
-        {
-          "date": "2025-11-04",
-          "open": 73.79,
-          "close": 72.51,
-          "high": 74.22,
-          "low": 71.49,
-          "volume": 1312358
-        },
-        {
-          "date": "2025-11-05",
-          "open": 69.33,
-          "close": 74.26,
-          "high": 74.82,
-          "low": 68.89,
-          "volume": 1672507
-        },
-        {
-          "date": "2025-11-06",
-          "open": 74.26,
-          "close": 75.24,
-          "high": 75.72,
-          "low": 73.12,
-          "volume": 1724829
-        },
-        {
-          "date": "2025-11-07",
-          "open": 73.09,
-          "close": 71.72,
-          "high": 73.52,
-          "low": 70.65,
-          "volume": 1585420
-        },
-        {
-          "date": "2025-11-10",
-          "open": 71.02,
-          "close": 70.52,
-          "high": 71.23,
-          "low": 67.02,
-          "volume": 2122826
-        },
-        {
-          "date": "2025-11-11",
-          "open": 71.02,
-          "close": 67.05,
-          "high": 71.08,
-          "low": 67.02,
-          "volume": 1409353
-        },
-        {
-          "date": "2025-11-12",
-          "open": 65.47,
-          "close": 67.62,
-          "high": 68.57,
-          "low": 64.68,
-          "volume": 1369682
-        },
-        {
-          "date": "2025-11-13",
-          "open": 66.6,
-          "close": 67.01,
-          "high": 67.89,
-          "low": 65.21,
-          "volume": 1216656
-        },
-        {
-          "date": "2025-11-14",
-          "open": 64.82,
-          "close": 63.29,
-          "high": 65.51,
-          "low": 63.28,
-          "volume": 1550452
-        },
-        {
-          "date": "2025-11-17",
-          "open": 63.41,
-          "close": 63.96,
-          "high": 65.51,
-          "low": 63.34,
-          "volume": 1162681
-        },
-        {
-          "date": "2025-11-18",
-          "open": 62.67,
-          "close": 63.74,
-          "high": 65.52,
-          "low": 62.22,
-          "volume": 1146975
-        },
         {
           "date": "2025-11-19",
           "open": 63.52,
@@ -10725,13 +10609,132 @@
           "high": 43.68,
           "low": 40.95,
           "volume": 1680471
+        },
+        {
+          "date": "2026-11-10",
+          "open": 44.14,
+          "close": 43.18,
+          "high": 44.55,
+          "low": 43,
+          "volume": 1131037
+        },
+        {
+          "date": "2026-11-11",
+          "open": 42.84,
+          "close": 45.56,
+          "high": 45.81,
+          "low": 42.57,
+          "volume": 1573228
+        },
+        {
+          "date": "2026-11-12",
+          "open": 44.78,
+          "close": 43.35,
+          "high": 46.08,
+          "low": 43.16,
+          "volume": 1655856
+        },
+        {
+          "date": "2026-11-13",
+          "open": 43.55,
+          "close": 40.1,
+          "high": 43.74,
+          "low": 39.81,
+          "volume": 2090706
+        },
+        {
+          "date": "2026-11-16",
+          "open": 39.02,
+          "close": 36.22,
+          "high": 39.07,
+          "low": 36.09,
+          "volume": 2043916
+        },
+        {
+          "date": "2026-11-17",
+          "open": 35.04,
+          "close": 35.9,
+          "high": 36.69,
+          "low": 35.01,
+          "volume": 1327202
+        },
+        {
+          "date": "2026-11-18",
+          "open": 36.97,
+          "close": 37.94,
+          "high": 38.2,
+          "low": 36.5,
+          "volume": 1734466
+        },
+        {
+          "date": "2026-11-19",
+          "open": 37.2,
+          "close": 37.71,
+          "high": 38.06,
+          "low": 36.85,
+          "volume": 885158
+        },
+        {
+          "date": "2026-11-20",
+          "open": 36.34,
+          "close": 37.17,
+          "high": 37.43,
+          "low": 36.18,
+          "volume": 957299
+        },
+        {
+          "date": "2026-11-23",
+          "open": 36.5,
+          "close": 38.29,
+          "high": 38.36,
+          "low": 36.18,
+          "volume": 1279885
+        },
+        {
+          "date": "2026-11-24",
+          "open": 42.12,
+          "close": 40.96,
+          "high": 42.12,
+          "low": 40.48,
+          "volume": 2804916
+        },
+        {
+          "date": "2026-11-25",
+          "open": 39.8,
+          "close": 39.61,
+          "high": 40.92,
+          "low": 39.5,
+          "volume": 1241292
+        },
+        {
+          "date": "2026-11-26",
+          "open": 40.41,
+          "close": 41,
+          "high": 41.51,
+          "low": 39.96,
+          "volume": 1305685
+        },
+        {
+          "date": "2026-11-27",
+          "open": 41.2,
+          "close": 44.74,
+          "high": 44.82,
+          "low": 40.66,
+          "volume": 2121667
+        },
+        {
+          "date": "2026-11-30",
+          "open": 44.75,
+          "close": 45.79,
+          "high": 46.49,
+          "low": 43.04,
+          "volume": 2147839
         }
       ],
       "quote": {
-        "price": 42.57,
-        "time": "2026-11-09 15:00:00",
-        "source": "腾讯财经日K收盘",
-        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601138,day,,,600,qfq"
+        "price": 45.79,
+        "previousClose": 44.74,
+        "time": "2026-11-30 15:00:00"
       },
       "tech": {
         "date": "2026-10-23",
@@ -10742,27 +10745,27 @@
         "state": "偏弱",
         "volumeRatio": 1.3107914277717636
       },
-      "levelDate": "2026-11-09",
+      "levelDate": "2026-11-30",
       "levelType": "上升趋势回踩 / 下降趋势收盘企稳 · 周一/周三复核 · 触价不等于成交",
       "distances": [
         {
-          "delta": -0.03999999999999915,
-          "pct": -0.09396288466055708,
+          "delta": -1.3999999999999986,
+          "pct": -3.0574361214238883,
           "inside": false
         },
         {
-          "delta": -1.2800000000000011,
-          "pct": -3.006812309137893,
+          "delta": -4.199999999999996,
+          "pct": -9.172308364271666,
           "inside": false
         },
         {
-          "delta": 3.8999999999999986,
-          "pct": 9.161381254404507,
+          "delta": 4.200000000000003,
+          "pct": 9.17230836427168,
           "inside": false
         },
         {
-          "delta": 14.630000000000003,
-          "pct": 34.36692506459949,
+          "delta": 8.399999999999999,
+          "pct": 18.344616728543347,
           "inside": false
         }
       ],
@@ -10829,95 +10832,96 @@
       "mediaNews": [],
       "mediaError": true,
       "sellReference": {
-        "price": 42.57,
-        "asOf": "2026-11-09",
+        "price": 45.79,
+        "asOf": "2026-11-30",
         "source": "最近复核日收盘基准，非持仓成本"
       },
       "historyStale": false,
       "sellReview": {
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "policy": "ma60-trend-final-20261104",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "policy": "swing-atr-four-tier-20261112",
         "levels": [
           [
-            46.47,
-            46.47
+            49.99,
+            49.99
           ],
           [
-            57.2,
-            57.2
+            54.19,
+            54.19
           ]
         ],
         "status": "adopted"
       },
       "levelReview": {
-        "policyId": "ma60-trend-final-20261104",
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "referenceDate": "2026-11-09",
-        "referencePrice": 42.57,
-        "atr20": 2.8305,
+        "policyId": "swing-atr-four-tier-20261112",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "referenceDate": "2026-11-30",
+        "referencePrice": 45.79,
+        "atr20": 2.8000000000000003,
         "trend": "下降趋势",
-        "ma5": 42.95,
-        "ma20": 46.47,
-        "ma60": 57.2,
-        "signalDate": "2026-11-09",
-        "signalClose": 42.57,
-        "signalMA5": 42.95,
-        "low60": 40.52,
-        "lowAnchor": null,
-        "anchorDate": null,
-        "high20": 53.3,
+        "ma5": 42.42,
+        "ma20": 41.11,
+        "ma60": 51.28,
+        "signalDate": "2026-11-30",
+        "signalClose": 45.79,
+        "signalMA5": 42.42,
+        "low5": 39.5,
+        "low10": 35.01,
+        "low20": 35.01,
+        "low60": 35.01,
+        "high20": 46.49,
         "possibleLimitUp": false,
         "limitUpConfirmation": null,
         "levels": [
           [
-            42.53,
-            42.53
+            44.39,
+            44.39
           ],
           [
-            41.29,
-            41.29
+            41.59,
+            41.59
           ],
           [
-            46.47,
-            46.47
+            49.99,
+            49.99
           ],
           [
-            57.2,
-            57.2
+            54.19,
+            54.19
           ]
         ],
         "bands": [
           {
-            "low": 42.53,
-            "high": 42.53,
-            "note": "近60日低点与复盘收盘计算"
+            "low": 44.39,
+            "high": 44.39,
+            "note": "近5日低点与复盘收盘减0.5ATR取较高"
           },
           {
-            "low": 41.29,
-            "high": 41.29,
-            "note": "近60日低点与复盘收盘计算"
+            "low": 41.59,
+            "high": 41.59,
+            "note": "近10日低点与复盘收盘减1.5ATR取较高"
           },
           {
-            "low": 46.47,
-            "high": 46.47,
-            "note": "MA20"
+            "low": 49.99,
+            "high": 49.99,
+            "note": "买①加2ATR与复盘收盘加1ATR取较高"
           },
           {
-            "low": 57.2,
-            "high": 57.2,
-            "note": "MA60"
+            "low": 54.19,
+            "high": 54.19,
+            "note": "买②加4ATR与卖①加1.5ATR取较高"
           }
         ],
         "status": "adopted",
-        "nextScheduled": "2026-11-11 16:30",
-        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601138,day,,,600,qfq",
-        "reason": "复盘收盘与MA60比较；下降趋势买①需完整收盘站上MA5，涨停次日复核；价格条件不等于成交或账户许可",
+        "nextScheduled": "2026-12-02 16:30",
+        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601138,day,,,640,qfq",
+        "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
         "marketGate": {
           "policyId": "completed-month-ma20-v1",
-          "asOf": "2026-11-09",
-          "checkedAt": "2026-11-09T08:35:27.583Z",
+          "asOf": "2026-11-30",
+          "checkedAt": "2026-11-30T08:30:45.339Z",
           "dataDate": "2026-10-30",
           "lastCompleteMonth": "2026-10-30",
           "monthCount": 20,
@@ -10930,12 +10934,12 @@
             "policyId": "weekly-ma10-ma20-three-state-v1",
             "status": "weak",
             "passed": false,
-            "asOf": "2026-11-09",
-            "checkedAt": "2026-11-09T08:35:27.583Z",
-            "dataDate": "2026-11-06",
-            "indexClose": 3649.18,
-            "ma10": 3792.941,
-            "ma20": 3856.5840000000003,
+            "asOf": "2026-11-30",
+            "checkedAt": "2026-11-30T08:30:45.339Z",
+            "dataDate": "2026-11-27",
+            "indexClose": 3606.49,
+            "ma10": 3697.3939999999993,
+            "ma20": 3791.9625000000005,
             "maxTotalWeight": 0.6,
             "maxSingleWeight": 0.18,
             "allowedBuyTiers": [
@@ -10958,7 +10962,7 @@
         "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh601138,day,,,320,qfq",
         "scope": "只读状态检查；未重算采用档位"
       },
-      "price": 42.57
+      "price": 45.79
     },
     {
       "symbol": "sz002463",
@@ -10970,143 +10974,23 @@
       "report": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-08-26/510ef2bf-102c-47af-aab9-ec715b88b306.PDF",
       "levels": [
         [
-          77.03,
-          77.03
+          92.22,
+          92.22
         ],
         [
-          74.79,
-          74.79
+          84.87,
+          84.87
         ],
         [
-          98.89,
-          98.89
+          106.92,
+          106.92
         ],
         [
-          113.66,
-          113.66
+          117.95,
+          117.95
         ]
       ],
       "rows": [
-        {
-          "date": "2025-10-29",
-          "open": 81.96,
-          "close": 78.88,
-          "high": 82.62,
-          "low": 77.8,
-          "volume": 727189
-        },
-        {
-          "date": "2025-10-30",
-          "open": 78.8,
-          "close": 75.2,
-          "high": 79.8,
-          "low": 75.17,
-          "volume": 621184
-        },
-        {
-          "date": "2025-10-31",
-          "open": 74.77,
-          "close": 70.46,
-          "high": 75.72,
-          "low": 70.15,
-          "volume": 639764
-        },
-        {
-          "date": "2025-11-03",
-          "open": 69.57,
-          "close": 71.13,
-          "high": 71.16,
-          "low": 68.4,
-          "volume": 541924
-        },
-        {
-          "date": "2025-11-04",
-          "open": 71,
-          "close": 70.5,
-          "high": 73.02,
-          "low": 69.88,
-          "volume": 454190
-        },
-        {
-          "date": "2025-11-05",
-          "open": 67.52,
-          "close": 69.89,
-          "high": 70.47,
-          "low": 66.94,
-          "volume": 469480
-        },
-        {
-          "date": "2025-11-06",
-          "open": 70.31,
-          "close": 72.01,
-          "high": 72.45,
-          "low": 69.59,
-          "volume": 485588
-        },
-        {
-          "date": "2025-11-07",
-          "open": 70.72,
-          "close": 68.94,
-          "high": 70.75,
-          "low": 68.1,
-          "volume": 460990
-        },
-        {
-          "date": "2025-11-10",
-          "open": 68.28,
-          "close": 67.09,
-          "high": 69.16,
-          "low": 65.5,
-          "volume": 501011
-        },
-        {
-          "date": "2025-11-11",
-          "open": 68.4,
-          "close": 64.98,
-          "high": 68.54,
-          "low": 64.65,
-          "volume": 450637
-        },
-        {
-          "date": "2025-11-12",
-          "open": 63.81,
-          "close": 63.62,
-          "high": 64.79,
-          "low": 62.57,
-          "volume": 547662
-        },
-        {
-          "date": "2025-11-13",
-          "open": 63.48,
-          "close": 63.96,
-          "high": 64.47,
-          "low": 62.52,
-          "volume": 363476
-        },
-        {
-          "date": "2025-11-14",
-          "open": 62.1,
-          "close": 61.11,
-          "high": 62.3,
-          "low": 61.11,
-          "volume": 434686
-        },
-        {
-          "date": "2025-11-17",
-          "open": 61.6,
-          "close": 61.9,
-          "high": 63.79,
-          "low": 61.31,
-          "volume": 414379
-        },
-        {
-          "date": "2025-11-18",
-          "open": 61.39,
-          "close": 62.52,
-          "high": 64.18,
-          "low": 61.22,
-          "volume": 421166
-        },
         {
           "date": "2025-11-19",
           "open": 63,
@@ -12986,13 +12870,132 @@
           "high": 79.8,
           "low": 72.1,
           "volume": 841738
+        },
+        {
+          "date": "2026-11-10",
+          "open": 81.64,
+          "close": 81.3,
+          "high": 84.47,
+          "low": 80.82,
+          "volume": 689544
+        },
+        {
+          "date": "2026-11-11",
+          "open": 81.3,
+          "close": 89.43,
+          "high": 89.43,
+          "low": 81.07,
+          "volume": 803575
+        },
+        {
+          "date": "2026-11-12",
+          "open": 90.68,
+          "close": 91.33,
+          "high": 96.07,
+          "low": 90.19,
+          "volume": 903775
+        },
+        {
+          "date": "2026-11-13",
+          "open": 93.15,
+          "close": 82.2,
+          "high": 93.88,
+          "low": 82.2,
+          "volume": 890634
+        },
+        {
+          "date": "2026-11-16",
+          "open": 79.8,
+          "close": 73.98,
+          "high": 80.99,
+          "low": 73.98,
+          "volume": 839122
+        },
+        {
+          "date": "2026-11-17",
+          "open": 73.98,
+          "close": 72.9,
+          "high": 76.81,
+          "low": 71.77,
+          "volume": 790346
+        },
+        {
+          "date": "2026-11-18",
+          "open": 76.3,
+          "close": 80.19,
+          "high": 80.19,
+          "low": 75.89,
+          "volume": 1048115
+        },
+        {
+          "date": "2026-11-19",
+          "open": 77.21,
+          "close": 81.1,
+          "high": 81.86,
+          "low": 77,
+          "volume": 793128
+        },
+        {
+          "date": "2026-11-20",
+          "open": 78.71,
+          "close": 80.32,
+          "high": 83.09,
+          "low": 78.71,
+          "volume": 800431
+        },
+        {
+          "date": "2026-11-23",
+          "open": 80,
+          "close": 82.7,
+          "high": 83.87,
+          "low": 77.64,
+          "volume": 975694
+        },
+        {
+          "date": "2026-11-24",
+          "open": 90.66,
+          "close": 84.13,
+          "high": 90.7,
+          "low": 83.8,
+          "volume": 1020527
+        },
+        {
+          "date": "2026-11-25",
+          "open": 80.97,
+          "close": 79.49,
+          "high": 84.89,
+          "low": 79.31,
+          "volume": 655494
+        },
+        {
+          "date": "2026-11-26",
+          "open": 81.82,
+          "close": 81.09,
+          "high": 84.48,
+          "low": 79.6,
+          "volume": 675707
+        },
+        {
+          "date": "2026-11-27",
+          "open": 81.1,
+          "close": 89.2,
+          "high": 89.2,
+          "low": 80.15,
+          "volume": 1056740
+        },
+        {
+          "date": "2026-11-30",
+          "open": 90.02,
+          "close": 95.9,
+          "high": 95.91,
+          "low": 87.88,
+          "volume": 1061896
         }
       ],
       "quote": {
-        "price": 77.1,
-        "time": "2026-11-09 15:00:00",
-        "source": "腾讯财经日K收盘",
-        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002463,day,,,600,qfq"
+        "price": 95.9,
+        "previousClose": 89.2,
+        "time": "2026-11-30 15:00:00"
       },
       "tech": {
         "date": "2026-10-23",
@@ -13003,27 +13006,27 @@
         "state": "偏弱",
         "volumeRatio": 1.2188310800511055
       },
-      "levelDate": "2026-11-09",
+      "levelDate": "2026-11-30",
       "levelType": "上升趋势回踩 / 下降趋势收盘企稳 · 周一/周三复核 · 触价不等于成交",
       "distances": [
         {
-          "delta": -0.06999999999999318,
-          "pct": -0.09079118028533487,
+          "delta": -3.680000000000007,
+          "pct": -3.8373305526590267,
           "inside": false
         },
         {
-          "delta": -2.309999999999988,
-          "pct": -2.9961089494163273,
+          "delta": -11.030000000000001,
+          "pct": -11.501564129301356,
           "inside": false
         },
         {
-          "delta": 21.790000000000006,
-          "pct": 28.261997405966287,
+          "delta": 11.019999999999996,
+          "pct": 11.491136600625646,
           "inside": false
         },
         {
-          "delta": 36.56,
-          "pct": 47.41893644617381,
+          "delta": 22.049999999999997,
+          "pct": 22.992700729927005,
           "inside": false
         }
       ],
@@ -14034,95 +14037,96 @@
       "mediaNews": [],
       "mediaError": true,
       "sellReference": {
-        "price": 77.1,
-        "asOf": "2026-11-09",
+        "price": 95.9,
+        "asOf": "2026-11-30",
         "source": "最近复核日收盘基准，非持仓成本"
       },
       "historyStale": false,
       "sellReview": {
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "policy": "ma60-trend-final-20261104",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "policy": "swing-atr-four-tier-20261112",
         "levels": [
           [
-            98.89,
-            98.89
+            106.92,
+            106.92
           ],
           [
-            113.66,
-            113.66
+            117.95,
+            117.95
           ]
         ],
         "status": "adopted"
       },
       "levelReview": {
-        "policyId": "ma60-trend-final-20261104",
-        "asOf": "2026-11-09T08:35:27.583Z",
-        "dataDate": "2026-11-09",
-        "referenceDate": "2026-11-09",
-        "referencePrice": 77.1,
-        "atr20": 7.767000000000001,
+        "policyId": "swing-atr-four-tier-20261112",
+        "asOf": "2026-11-30T08:30:45.339Z",
+        "dataDate": "2026-11-30",
+        "referenceDate": "2026-11-30",
+        "referencePrice": 95.9,
+        "atr20": 7.3515,
         "trend": "下降趋势",
-        "ma5": 79.08,
-        "ma20": 98.89,
-        "ma60": 113.66,
-        "signalDate": "2026-11-09",
-        "signalClose": 77.1,
-        "signalMA5": 79.08,
-        "low60": 72.1,
-        "lowAnchor": null,
-        "anchorDate": null,
-        "high20": 119.29,
+        "ma5": 85.96,
+        "ma20": 82.03,
+        "ma60": 104.43,
+        "signalDate": "2026-11-30",
+        "signalClose": 95.9,
+        "signalMA5": 85.96,
+        "low5": 79.31,
+        "low10": 71.77,
+        "low20": 71.77,
+        "low60": 71.77,
+        "high20": 96.07,
         "possibleLimitUp": false,
         "limitUpConfirmation": null,
         "levels": [
           [
-            77.03,
-            77.03
+            92.22,
+            92.22
           ],
           [
-            74.79,
-            74.79
+            84.87,
+            84.87
           ],
           [
-            98.89,
-            98.89
+            106.92,
+            106.92
           ],
           [
-            113.66,
-            113.66
+            117.95,
+            117.95
           ]
         ],
         "bands": [
           {
-            "low": 77.03,
-            "high": 77.03,
-            "note": "近60日低点与复盘收盘计算"
+            "low": 92.22,
+            "high": 92.22,
+            "note": "近5日低点与复盘收盘减0.5ATR取较高"
           },
           {
-            "low": 74.79,
-            "high": 74.79,
-            "note": "近60日低点与复盘收盘计算"
+            "low": 84.87,
+            "high": 84.87,
+            "note": "近10日低点与复盘收盘减1.5ATR取较高"
           },
           {
-            "low": 98.89,
-            "high": 98.89,
-            "note": "MA20"
+            "low": 106.92,
+            "high": 106.92,
+            "note": "买①加2ATR与复盘收盘加1ATR取较高"
           },
           {
-            "low": 113.66,
-            "high": 113.66,
-            "note": "MA60"
+            "low": 117.95,
+            "high": 117.95,
+            "note": "买②加4ATR与卖①加1.5ATR取较高"
           }
         ],
         "status": "adopted",
-        "nextScheduled": "2026-11-11 16:30",
-        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002463,day,,,600,qfq",
-        "reason": "复盘收盘与MA60比较；下降趋势买①需完整收盘站上MA5，涨停次日复核；价格条件不等于成交或账户许可",
+        "nextScheduled": "2026-12-02 16:30",
+        "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002463,day,,,640,qfq",
+        "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
         "marketGate": {
           "policyId": "completed-month-ma20-v1",
-          "asOf": "2026-11-09",
-          "checkedAt": "2026-11-09T08:35:27.583Z",
+          "asOf": "2026-11-30",
+          "checkedAt": "2026-11-30T08:30:45.339Z",
           "dataDate": "2026-10-30",
           "lastCompleteMonth": "2026-10-30",
           "monthCount": 20,
@@ -14135,12 +14139,12 @@
             "policyId": "weekly-ma10-ma20-three-state-v1",
             "status": "weak",
             "passed": false,
-            "asOf": "2026-11-09",
-            "checkedAt": "2026-11-09T08:35:27.583Z",
-            "dataDate": "2026-11-06",
-            "indexClose": 3649.18,
-            "ma10": 3792.941,
-            "ma20": 3856.5840000000003,
+            "asOf": "2026-11-30",
+            "checkedAt": "2026-11-30T08:30:45.339Z",
+            "dataDate": "2026-11-27",
+            "indexClose": 3606.49,
+            "ma10": 3697.3939999999993,
+            "ma20": 3791.9625000000005,
             "maxTotalWeight": 0.6,
             "maxSingleWeight": 0.18,
             "allowedBuyTiers": [
@@ -14163,7 +14167,7 @@
         "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz002463,day,,,320,qfq",
         "scope": "只读状态检查；未重算采用档位"
       },
-      "price": 77.1,
+      "price": 95.9,
       "longTermReview": {
         "materialEvents": [
           {
@@ -15720,8 +15724,8 @@
   },
   "marketGate": {
     "policyId": "completed-month-ma20-v1",
-    "asOf": "2026-11-09",
-    "checkedAt": "2026-11-09T08:35:27.583Z",
+    "asOf": "2026-11-30",
+    "checkedAt": "2026-11-30T08:30:45.339Z",
     "dataDate": "2026-10-30",
     "lastCompleteMonth": "2026-10-30",
     "monthCount": 20,
@@ -15734,12 +15738,12 @@
       "policyId": "weekly-ma10-ma20-three-state-v1",
       "status": "weak",
       "passed": false,
-      "asOf": "2026-11-09",
-      "checkedAt": "2026-11-09T08:35:27.583Z",
-      "dataDate": "2026-11-06",
-      "indexClose": 3649.18,
-      "ma10": 3792.941,
-      "ma20": 3856.5840000000003,
+      "asOf": "2026-11-30",
+      "checkedAt": "2026-11-30T08:30:45.339Z",
+      "dataDate": "2026-11-27",
+      "indexClose": 3606.49,
+      "ma10": 3697.3939999999993,
+      "ma20": 3791.9625000000005,
       "maxTotalWeight": 0.6,
       "maxSingleWeight": 0.18,
       "allowedBuyTiers": [

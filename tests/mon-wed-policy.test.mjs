@@ -8,7 +8,7 @@ assert.equal(reviewDay(Date.parse('2026-11-02T15:05:00+08:00')),'2026-11-02');
 assert.equal(reviewDay(Date.parse('2026-11-04T14:59:00+08:00')),'2026-11-02');
 assert.equal(reviewDay(Date.parse('2026-11-04T15:05:00+08:00')),'2026-11-04');
 assert.equal(nextReviewDay(Date.parse('2026-11-02T15:05:00+08:00')),'2026-11-02 16:30');
-const saved=JSON.parse(readFileSync(new URL('../worker/snapshot.json',import.meta.url),'utf8'));
+const saved=JSON.parse(readFileSync(new URL('./fixtures/snapshot-20261109.json',import.meta.url),'utf8'));
 const pinggao=saved.stocks.find(s=>s.symbol==='sh600312');
 const review=priceReview(pinggao.rows,Date.parse('2026-11-04T20:30:00+08:00'),{symbol:'sh600312',legacyA:{date:'2026-11-04',low:18.6}});
 assert.equal(review.policyId,POLICY);assert.equal(review.referenceDate,'2026-11-04');
