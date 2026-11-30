@@ -488,7 +488,14 @@ async function loadDashboardNew(){
    s.sellReference={price:review.referencePrice,asOf:review.referenceDate,source:'最近复核日收盘基准，非持仓成本'};
    s.distances=review.levels.map(v=>distance(s.quote.price,v));
   }catch(error){
-   s.levelReview={...error.reviewContext,policyId:POLICY,status:'pending',reason:error.message,marketGate:data.marketGate};
+   const saved=[latestDashboard,initialSnapshot].map(d=>d?.stocks?.find(x=>x.symbol===s.symbol))
+    .find(x=>x?.levelReview?.policyId===POLICY&&x.levelReview.status==='adopted');
+   const fallback=saved?.levelReview||{};
+   s.levelReview={...fallback,...error.reviewContext,policyId:POLICY,status:'pending',reason:error.message,marketGate:data.marketGate};
+   if(saved){
+    s.levelReview.referenceLevels=saved.levels;
+    s.levelReview.referenceLevelsDate=fallback.referenceDate;
+   }
    s.sellReview={status:'pending',levels:[null,null]};
    s.levels=[null,null,null,null];s.distances=[null,null,null,null];s.levelDate='待核验';
    s.levelType='新规则档位待核验，旧档停止使用';s.sellReference=null;
