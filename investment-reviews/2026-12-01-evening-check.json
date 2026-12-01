@@ -1,0 +1,76 @@
+{
+  "checkedAt": "2026-12-01T12:26:07.893Z",
+  "results": [
+    {
+      "code": "600312",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=600312",
+      "notices": []
+    },
+    {
+      "code": "002156",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=002156",
+      "notices": [
+        {
+          "title": "通富微电:第八届董事会第二十四次会议决议公告",
+          "id": "AN202612011832261218",
+          "date": "2026-12-02 00:00:00"
+        },
+        {
+          "title": "通富微电:关于以集中竞价交易方式回购公司股份方案的公告",
+          "id": "AN202612011832261209",
+          "date": "2026-12-02 00:00:00"
+        },
+        {
+          "title": "通富微电:回购股份报告书",
+          "id": "AN202612011832261173",
+          "date": "2026-12-02 00:00:00"
+        }
+      ]
+    },
+    {
+      "code": "601138",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=601138",
+      "notices": [
+        {
+          "title": "工业富联:富士康工业互联网股份有限公司关于2026年员工持股计划完成股票购买的公告",
+          "id": "AN202611301832212021",
+          "date": "2026-12-01 00:00:00"
+        }
+      ]
+    },
+    {
+      "code": "002463",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=002463",
+      "notices": [
+        {
+          "title": "沪电股份:2026年12月1日投资者关系活动记录表",
+          "id": "AN202612011832260952",
+          "date": "2026-12-01 00:00:00"
+        },
+        {
+          "title": "沪电股份:关于回购公司股份的进展公告",
+          "id": "AN202611301832215515",
+          "date": "2026-12-01 00:00:00"
+        }
+      ]
+    }
+  ],
+  "verifiedEvents": [
+    {
+      "announcementId": "2026-070",
+      "symbol": "sz002156",
+      "title": "通富微电董事会通过股份回购方案",
+      "officialDisclosureDate": "2026-12-02",
+      "checkedAt": "2026-12-01T12:26:34.770Z",
+      "source": "https://pdf.dfcfw.com/pdf/H2_AN202612011832261209_1.pdf",
+      "summary": "董事会已审议通过集中竞价回购方案，资金规模1.5亿至3亿元，价格上限60元/股，回购期限自董事会审议通过起12个月内，股份用于股权激励或员工持股计划。实际成交、资金来源及现金流影响仍待后续披露，长期价值结论维持待核验。"
+    },
+    {
+      "announcementId": "2026-1201-048",
+      "symbol": "sz002463",
+      "checkedAt": "2026-12-01T12:26:34.770Z",
+      "source": "https://pdf.dfcfw.com/pdf/H2_AN202612011832260952_1.pdf",
+      "finding": "公司调研记录重述1.6T批量出货、224Gbps小批量供货及泰国子公司前三季度扭亏，相关内容已记入上一轮研究，无实质变化。"
+    }
+  ]
+}
