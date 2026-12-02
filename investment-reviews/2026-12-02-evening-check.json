@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-02T12:26:10.369Z",
+  "results": [
+    {
+      "code": "600312",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=600312",
+      "notices": []
+    },
+    {
+      "code": "002156",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=002156",
+      "notices": [
+        {
+          "title": "通富微电:关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+          "id": "AN202612021832308938",
+          "date": "2026-12-03 00:00:00"
+        },
+        {
+          "title": "通富微电:关于与专业投资机构共同投资合伙企业的公告",
+          "id": "AN202612021832308881",
+          "date": "2026-12-03 00:00:00"
+        },
+        {
+          "title": "通富微电:第八届董事会第二十四次会议决议公告",
+          "id": "AN202612011832261218",
+          "date": "2026-12-02 00:00:00"
+        },
+        {
+          "title": "通富微电:关于以集中竞价交易方式回购公司股份方案的公告",
+          "id": "AN202612011832261209",
+          "date": "2026-12-02 00:00:00"
+        },
+        {
+          "title": "通富微电:回购股份报告书",
+          "id": "AN202612011832261173",
+          "date": "2026-12-02 00:00:00"
+        }
+      ]
+    },
+    {
+      "code": "601138",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=601138",
+      "notices": []
+    },
+    {
+      "code": "002463",
+      "source": "https://np-anotice-stock.eastmoney.com/api/security/ann?sr=-1&page_size=20&page_index=1&ann_type=A&stock_list=002463",
+      "notices": []
+    }
+  ],
+  "verifiedEvent": {
+    "announcementId": "2026-073",
+    "symbol": "sz002156",
+    "title": "通富微电拟认缴算力产业基金",
+    "officialDisclosureDate": "2026-12-03",
+    "checkedAt": "2026-12-02T12:26:32.186Z",
+    "source": "https://pdf.dfcfw.com/pdf/H2_AN202612021832308881_1.pdf",
+    "summary": "公司公告称拟以自有资金认缴3,000万元，占本次合伙企业认缴总额5.64%，基金聚焦通用GPU及AI算力产业。实缴、项目退出和现金回报仍待跟踪，长期价值结论维持待核验。"
+  }
+}
