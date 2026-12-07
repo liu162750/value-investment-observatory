@@ -29,14 +29,34 @@ snapshot.marketGate=marketGate;
 for(const stock of stocks){
  const source=data.stocks?.[stock.symbol];
  if(!source?.source?.includes('qfq')||!Array.isArray(source.bars))throw Error(stock.symbol+'缺少前复权来源或日线');
- if(source.bars.length<120)throw Error(stock.symbol+'前复权完整日线少于120根');
+ const completeBars=source.bars.filter(row=>row?.date<today||row?.date===today&&new Date(now).toLocaleTimeString('en-GB',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})>='15:05');
+ if(completeBars.length<250)throw Error(stock.symbol+'有来源前复权完整日线少于250根');
  const saved=snapshot.stocks.find(s=>s.symbol===stock.symbol);
  if(!saved)throw Error(stock.symbol+'快照缺失');
  const prior=data.previousReview.stocks?.[stock.symbol]||saved.levelReview||null;
- const review=priceReview(source.bars,now,{symbol:stock.symbol,previous:prior,legacyA:stock.symbol==='sh600312'?{date:'2026-11-04',low:18.60}:null});
+ let review;
+ try{
+  review=priceReview(source.bars,now,{symbol:stock.symbol,previous:prior,legacyA:stock.symbol==='sh600312'?{date:'2026-11-04',low:18.60}:null});
+  if(reviewDay(now)===today&&source.quote?.time?.slice(0,10)===today&&review.referenceDate!==today)throw Error(stock.symbol+'当日完整日线尚未更新');
+ }catch(error){
+  const savedLevels=prior?.levels||saved.levelReview?.levels||saved.levels;
+  if(!error.reviewContext||!Array.isArray(savedLevels)||savedLevels.length!==4||savedLevels.some(level=>!Array.isArray(level)||level.length!==2||level.some(value=>!Number.isFinite(value))))throw error;
+  const context=error.reviewContext;
+  review={...context,status:'pending',levels:savedLevels,referenceLevels:savedLevels,referenceLevelsDate:prior?.referenceDate||saved.levelReview?.referenceDate||saved.levelDate||null,candidateLevels:context.candidateLevels,reason:error.message,source:source.source,marketGate};
+  result.stocks[stock.symbol]=review;
+  saved.rows=source.bars.slice(-250);
+  saved.levels=savedLevels;
+  saved.levelReview=review;
+  saved.quote=source.quote;
+  saved.price=source.quote?.price??saved.price;
+  saved.sellReview={asOf:review.asOf,dataDate:review.referenceDate,policy:POLICY,levels:savedLevels.slice(2),status:'pending',reason:error.message};
+  saved.levelDate=review.referenceLevelsDate||'待核验';
+  saved.levelType='新候选未通过校验；旧档仅历史参考，不构成许可';
+  saved.distances=savedLevels.map(level=>distance(saved.quote?.price,level));
+  continue;
+ }
  review.source=source.source;
  review.marketGate=marketGate;
- if(reviewDay(now)===today&&source.quote?.time?.slice(0,10)===today&&review.referenceDate!==today)throw Error(stock.symbol+'当日完整日线尚未更新');
  result.stocks[stock.symbol]=review;
  saved.rows=source.bars.slice(-250);
  saved.levels=review.levels;

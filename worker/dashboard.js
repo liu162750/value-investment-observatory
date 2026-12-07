@@ -489,12 +489,12 @@ async function loadDashboardNew(){
    s.distances=review.levels.map(v=>distance(s.quote.price,v));
   }catch(error){
    const saved=[latestDashboard,initialSnapshot].map(d=>d?.stocks?.find(x=>x.symbol===s.symbol))
-    .find(x=>x?.levelReview?.policyId===POLICY&&x.levelReview.status==='adopted');
+    .find(x=>x?.levelReview?.policyId===POLICY&&(x.levelReview.status==='adopted'||Array.isArray(x.levelReview.referenceLevels)));
    const fallback=saved?.levelReview||{};
    s.levelReview={...fallback,...error.reviewContext,policyId:POLICY,status:'pending',reason:error.message,marketGate:data.marketGate};
    if(saved){
-    s.levelReview.referenceLevels=saved.levels;
-    s.levelReview.referenceLevelsDate=fallback.referenceDate;
+    s.levelReview.referenceLevels=fallback.referenceLevels||saved.levels||fallback.levels;
+    s.levelReview.referenceLevelsDate=fallback.referenceLevelsDate||fallback.referenceDate||saved.levelDate||null;
    }
    s.sellReview={status:'pending',levels:[null,null]};
    s.levels=[null,null,null,null];s.distances=[null,null,null,null];s.levelDate='待核验';

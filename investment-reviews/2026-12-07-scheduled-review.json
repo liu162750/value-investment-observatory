@@ -1,0 +1,90 @@
+{
+  "asOf": "2026-12-07T08:43:37.791Z",
+  "checkedAtLocal": "2026-12-07 16:43:37",
+  "reviewType": "scheduled-mon-wed-price-review",
+  "policyId": "swing-atr-four-tier-20261112",
+  "input": "investment-reviews/2026-12-07-review-input.json",
+  "dailyBars": {
+    "provider": "腾讯财经前复权日线",
+    "countPerSymbol": 641,
+    "lastCompleteDate": "2026-12-07",
+    "sources": [
+      "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh600312,day,,,640,qfq",
+      "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sz002156,day,,,640,qfq",
+      "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh601138,day,,,640,qfq",
+      "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sz002463,day,,,640,qfq"
+    ]
+  },
+  "stocks": {
+    "sh600312": {
+      "status": "adopted",
+      "trend": "上升趋势",
+      "referenceDate": "2026-12-07",
+      "referenceClose": 23.39,
+      "atr20": 0.871,
+      "levels": [20.37, 19.5, 23.9, 25.1]
+    },
+    "sz002156": {
+      "status": "adopted",
+      "trend": "下降趋势",
+      "referenceDate": "2026-12-07",
+      "referenceClose": 41.9,
+      "atr20": 2.953,
+      "levels": [41.46, 37.47, 47.37, 51.8]
+    },
+    "sh601138": {
+      "status": "pending",
+      "reason": "候选买T1与买T2均为37.41，净间距0，小于0.8×ATR20（2.08）；保存原四档作历史参考，不给候选许可",
+      "referenceDate": "2026-12-02",
+      "referenceLevels": [43.14, 40.5, 48.42, 52.39],
+      "candidateLevels": [37.41, 37.41, 42.61, 47.82]
+    },
+    "sz002463": {
+      "status": "pending",
+      "reason": "候选买T1与买T2均为76.94，净间距0，小于0.8×ATR20（5.52）；保存原四档作历史参考，不给候选许可",
+      "referenceDate": "2026-12-02",
+      "referenceLevels": [89.44, 82.45, 103.43, 113.93],
+      "candidateLevels": [76.94, 76.94, 90.75, 104.55]
+    }
+  },
+  "marketGate": {
+    "policyId": "completed-month-ma20-v1",
+    "checkedAt": "2026-12-07T08:43:37.791Z",
+    "lastCompleteMonth": "2026-11-30",
+    "monthCount": 20,
+    "indexClose": 3674.49,
+    "ma20month": 3828.959,
+    "frozen": true,
+    "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh000001,month,,,45,qfq",
+    "weekly": {
+      "status": "weak",
+      "dataDate": "2026-12-04",
+      "indexClose": 3618.69,
+      "ma10": 3670.426,
+      "ma20": 3784.6895,
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001,week,,,40,qfq"
+    }
+  },
+  "officialDisclosureCheck": {
+    "checkedAt": "2026-12-07T08:49:00Z",
+    "source": "https://www.cninfo.com.cn/new/hisAnnouncement/query",
+    "dateRange": "2026-12-07~2026-12-07",
+    "symbols": ["600312", "002156", "601138", "002463"],
+    "result": "四个代码当日查询均返回0条披露；无新增正式报告或重大事项触发基本面临时复核"
+  },
+  "appointmentCheck": {
+    "checkedAt": "2026-12-07T08:49:00Z",
+    "source": "https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_PUBLIC_BS_APPOIN",
+    "reportPeriod": "2026-12-31",
+    "result": "接口未返回有效预约记录；未来预约日期待核验，不将旧三季报日期作为未来提醒",
+    "priorEventCalendarPreserved": true
+  },
+  "nextScheduledReview": "2026-12-09 16:30 Asia/Shanghai",
+  "execution": {
+    "script": "node scripts/review-weekly.mjs investment-reviews/2026-12-07-review-input.json",
+    "previousReviewPassed": true,
+    "npmTest": "passed",
+    "npmBuild": "passed",
+    "websiteDeployment": "pending"
+  }
+}
