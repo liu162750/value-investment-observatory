@@ -1,11 +1,11 @@
 {
   "policyId": "swing-atr-four-tier-20261112",
-  "asOf": "2026-12-07T08:43:37.791Z",
-  "previousReviewAsOf": "2026-12-02T08:34:17.656Z",
+  "asOf": "2026-12-09T12:32:17.624Z",
+  "previousReviewAsOf": "2026-12-07T08:43:37.791Z",
   "marketGate": {
     "policyId": "completed-month-ma20-v1",
-    "asOf": "2026-12-07",
-    "checkedAt": "2026-12-07T08:43:37.791Z",
+    "asOf": "2026-12-09",
+    "checkedAt": "2026-12-09T12:32:17.624Z",
     "dataDate": "2026-11-30",
     "lastCompleteMonth": "2026-11-30",
     "monthCount": 20,
@@ -18,8 +18,8 @@
       "policyId": "weekly-ma10-ma20-three-state-v1",
       "status": "weak",
       "passed": false,
-      "asOf": "2026-12-07",
-      "checkedAt": "2026-12-07T08:43:37.791Z",
+      "asOf": "2026-12-09",
+      "checkedAt": "2026-12-09T12:32:17.624Z",
       "dataDate": "2026-12-04",
       "indexClose": 3618.69,
       "ma10": 3670.4260000000004,
@@ -35,23 +35,23 @@
   "stocks": {
     "sh600312": {
       "policyId": "swing-atr-four-tier-20261112",
-      "asOf": "2026-12-07T08:43:37.791Z",
-      "dataDate": "2026-12-07",
-      "referenceDate": "2026-12-07",
-      "referencePrice": 23.39,
-      "atr20": 0.8710000000000001,
+      "asOf": "2026-12-09T12:32:17.624Z",
+      "dataDate": "2026-12-09",
+      "referenceDate": "2026-12-09",
+      "referencePrice": 23.9,
+      "atr20": 0.9029999999999998,
       "trend": "上升趋势",
-      "ma5": 22.76,
-      "ma20": 22.05,
-      "ma60": 20.82,
-      "signalDate": "2026-12-07",
-      "signalClose": 23.39,
-      "signalMA5": 22.76,
-      "low5": 22.15,
-      "low10": 21.35,
+      "ma5": 23.2,
+      "ma20": 22.3,
+      "ma60": 20.95,
+      "signalDate": "2026-12-09",
+      "signalClose": 23.9,
+      "signalMA5": 23.2,
+      "low5": 22.18,
+      "low10": 21.66,
       "low20": 20.37,
       "low60": 18.36,
-      "high20": 23.9,
+      "high20": 24.15,
       "possibleLimitUp": false,
       "limitUpConfirmation": null,
       "levels": [
@@ -60,16 +60,16 @@
           20.37
         ],
         [
-          19.5,
-          19.5
+          19.47,
+          19.47
         ],
         [
-          23.9,
-          23.9
+          24.15,
+          24.15
         ],
         [
-          25.1,
-          25.1
+          25.36,
+          25.36
         ]
       ],
       "bands": [
@@ -79,29 +79,29 @@
           "note": "近20日低点"
         },
         {
-          "low": 19.5,
-          "high": 19.5,
+          "low": 19.47,
+          "high": 19.47,
           "note": "近20日低点减1ATR"
         },
         {
-          "low": 23.9,
-          "high": 23.9,
+          "low": 24.15,
+          "high": 24.15,
           "note": "近20日高点"
         },
         {
-          "low": 25.1,
-          "high": 25.1,
+          "low": 25.36,
+          "high": 25.36,
           "note": "近20日高点加1ATR与上浮5%取较高"
         }
       ],
       "status": "adopted",
-      "nextScheduled": "2026-12-09 16:30",
+      "nextScheduled": "2026-12-14 16:30",
       "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh600312,day,,,640,qfq",
       "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
       "marketGate": {
         "policyId": "completed-month-ma20-v1",
-        "asOf": "2026-12-07",
-        "checkedAt": "2026-12-07T08:43:37.791Z",
+        "asOf": "2026-12-09",
+        "checkedAt": "2026-12-09T12:32:17.624Z",
         "dataDate": "2026-11-30",
         "lastCompleteMonth": "2026-11-30",
         "monthCount": 20,
@@ -114,8 +114,8 @@
           "policyId": "weekly-ma10-ma20-three-state-v1",
           "status": "weak",
           "passed": false,
-          "asOf": "2026-12-07",
-          "checkedAt": "2026-12-07T08:43:37.791Z",
+          "asOf": "2026-12-09",
+          "checkedAt": "2026-12-09T12:32:17.624Z",
           "dataDate": "2026-12-04",
           "indexClose": 3618.69,
           "ma10": 3670.4260000000004,
@@ -131,19 +131,19 @@
     },
     "sz002156": {
       "policyId": "swing-atr-four-tier-20261112",
-      "asOf": "2026-12-07T08:43:37.791Z",
-      "dataDate": "2026-12-07",
-      "referenceDate": "2026-12-07",
-      "referencePrice": 41.9,
-      "atr20": 2.953,
+      "asOf": "2026-12-09T12:32:17.624Z",
+      "dataDate": "2026-12-09",
+      "referenceDate": "2026-12-09",
+      "referencePrice": 43.54,
+      "atr20": 2.894,
       "trend": "下降趋势",
-      "ma5": 43.87,
-      "ma20": 42.8,
-      "ma60": 49.07,
-      "signalDate": "2026-12-07",
-      "signalClose": 41.9,
-      "signalMA5": 43.87,
-      "low5": 41.46,
+      "ma5": 43.3,
+      "ma20": 42.61,
+      "ma60": 48.55,
+      "signalDate": "2026-12-09",
+      "signalClose": 43.54,
+      "signalMA5": 43.3,
+      "low5": 40.88,
       "low10": 35.89,
       "low20": 35.89,
       "low60": 35.89,
@@ -152,52 +152,52 @@
       "limitUpConfirmation": null,
       "levels": [
         [
-          41.46,
-          41.46
+          42.09,
+          42.09
         ],
         [
-          37.47,
-          37.47
+          39.2,
+          39.2
         ],
         [
-          47.37,
-          47.37
+          47.88,
+          47.88
         ],
         [
-          51.8,
-          51.8
+          52.22,
+          52.22
         ]
       ],
       "bands": [
         {
-          "low": 41.46,
-          "high": 41.46,
+          "low": 42.09,
+          "high": 42.09,
           "note": "近5日低点与复盘收盘减0.5ATR取较高"
         },
         {
-          "low": 37.47,
-          "high": 37.47,
+          "low": 39.2,
+          "high": 39.2,
           "note": "近10日低点与复盘收盘减1.5ATR取较高"
         },
         {
-          "low": 47.37,
-          "high": 47.37,
+          "low": 47.88,
+          "high": 47.88,
           "note": "买①加2ATR与复盘收盘加1ATR取较高"
         },
         {
-          "low": 51.8,
-          "high": 51.8,
+          "low": 52.22,
+          "high": 52.22,
           "note": "买②加4ATR与卖①加1.5ATR取较高"
         }
       ],
       "status": "adopted",
-      "nextScheduled": "2026-12-09 16:30",
+      "nextScheduled": "2026-12-14 16:30",
       "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sz002156,day,,,640,qfq",
       "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
       "marketGate": {
         "policyId": "completed-month-ma20-v1",
-        "asOf": "2026-12-07",
-        "checkedAt": "2026-12-07T08:43:37.791Z",
+        "asOf": "2026-12-09",
+        "checkedAt": "2026-12-09T12:32:17.624Z",
         "dataDate": "2026-11-30",
         "lastCompleteMonth": "2026-11-30",
         "monthCount": 20,
@@ -210,8 +210,8 @@
           "policyId": "weekly-ma10-ma20-three-state-v1",
           "status": "weak",
           "passed": false,
-          "asOf": "2026-12-07",
-          "checkedAt": "2026-12-07T08:43:37.791Z",
+          "asOf": "2026-12-09",
+          "checkedAt": "2026-12-09T12:32:17.624Z",
           "dataDate": "2026-12-04",
           "indexClose": 3618.69,
           "ma10": 3670.4260000000004,
@@ -227,37 +227,37 @@
     },
     "sh601138": {
       "policyId": "swing-atr-four-tier-20261112",
-      "asOf": "2026-12-07T08:43:37.791Z",
-      "dataDate": "2026-12-07",
-      "referenceDate": "2026-12-07",
-      "referencePrice": 38.28,
-      "atr20": 2.6025000000000005,
+      "asOf": "2026-12-09T12:32:17.624Z",
+      "dataDate": "2026-12-09",
+      "referenceDate": "2026-12-09",
+      "referencePrice": 37.28,
+      "atr20": 2.5085000000000006,
       "trend": "下降趋势",
-      "ma5": 42.32,
-      "ma20": 40.96,
-      "ma60": 49.53,
-      "nextScheduled": "2026-12-09 16:30",
+      "ma5": 39.85,
+      "ma20": 40.32,
+      "ma60": 48.61,
+      "nextScheduled": "2026-12-14 16:30",
       "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh601138,day,,,640,qfq",
       "candidateLevels": [
         [
-          37.41,
-          37.41
+          37.01,
+          37.01
         ],
         [
-          37.41,
-          37.41
+          37.01,
+          37.01
         ],
         [
-          42.61,
-          42.61
+          42.03,
+          42.03
         ],
         [
-          47.82,
-          47.82
+          47.04,
+          47.04
         ]
       ],
       "buyGap": 0,
-      "minimumBuyGap": 2.08,
+      "minimumBuyGap": 2.01,
       "status": "pending",
       "levels": [
         [
@@ -295,12 +295,12 @@
           52.39
         ]
       ],
-      "referenceLevelsDate": "2026-12-02",
+      "referenceLevelsDate": "2026-12-07",
       "reason": "波段四档顺序不成立，停止展示",
       "marketGate": {
         "policyId": "completed-month-ma20-v1",
-        "asOf": "2026-12-07",
-        "checkedAt": "2026-12-07T08:43:37.791Z",
+        "asOf": "2026-12-09",
+        "checkedAt": "2026-12-09T12:32:17.624Z",
         "dataDate": "2026-11-30",
         "lastCompleteMonth": "2026-11-30",
         "monthCount": 20,
@@ -313,8 +313,8 @@
           "policyId": "weekly-ma10-ma20-three-state-v1",
           "status": "weak",
           "passed": false,
-          "asOf": "2026-12-07",
-          "checkedAt": "2026-12-07T08:43:37.791Z",
+          "asOf": "2026-12-09",
+          "checkedAt": "2026-12-09T12:32:17.624Z",
           "dataDate": "2026-12-04",
           "indexClose": 3618.69,
           "ma10": 3670.4260000000004,
@@ -330,16 +330,16 @@
     },
     "sz002463": {
       "policyId": "swing-atr-four-tier-20261112",
-      "asOf": "2026-12-07T08:43:37.791Z",
-      "dataDate": "2026-12-07",
-      "referenceDate": "2026-12-07",
-      "referencePrice": 77.98,
-      "atr20": 6.903500000000001,
+      "asOf": "2026-12-09T12:32:17.624Z",
+      "dataDate": "2026-12-09",
+      "referenceDate": "2026-12-09",
+      "referencePrice": 78.73,
+      "atr20": 6.527000000000001,
       "trend": "下降趋势",
-      "ma5": 87.55,
-      "ma20": 84.15,
-      "ma60": 101.86,
-      "nextScheduled": "2026-12-09 16:30",
+      "ma5": 82.88,
+      "ma20": 83.61,
+      "ma60": 100.4,
+      "nextScheduled": "2026-12-14 16:30",
       "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sz002463,day,,,640,qfq",
       "candidateLevels": [
         [
@@ -351,16 +351,16 @@
           76.94
         ],
         [
-          90.75,
-          90.75
+          89.99,
+          89.99
         ],
         [
-          104.55,
-          104.55
+          103.05,
+          103.05
         ]
       ],
       "buyGap": 0,
-      "minimumBuyGap": 5.52,
+      "minimumBuyGap": 5.22,
       "status": "pending",
       "levels": [
         [
@@ -398,12 +398,12 @@
           113.93
         ]
       ],
-      "referenceLevelsDate": "2026-12-02",
+      "referenceLevelsDate": "2026-12-07",
       "reason": "波段四档顺序不成立，停止展示",
       "marketGate": {
         "policyId": "completed-month-ma20-v1",
-        "asOf": "2026-12-07",
-        "checkedAt": "2026-12-07T08:43:37.791Z",
+        "asOf": "2026-12-09",
+        "checkedAt": "2026-12-09T12:32:17.624Z",
         "dataDate": "2026-11-30",
         "lastCompleteMonth": "2026-11-30",
         "monthCount": 20,
@@ -416,8 +416,8 @@
           "policyId": "weekly-ma10-ma20-three-state-v1",
           "status": "weak",
           "passed": false,
-          "asOf": "2026-12-07",
-          "checkedAt": "2026-12-07T08:43:37.791Z",
+          "asOf": "2026-12-09",
+          "checkedAt": "2026-12-09T12:32:17.624Z",
           "dataDate": "2026-12-04",
           "indexClose": 3618.69,
           "ma10": 3670.4260000000004,

@@ -1,0 +1,258 @@
+{
+  "task": "周三正式T1/T2复核",
+  "scheduledAt": "2026-12-09 16:30 Asia/Shanghai",
+  "actualAt": "2026-12-09T12:32:17.624Z",
+  "delayReason": "16:30时段未完成正式复核；收盘数据确认后于20:32实际执行，未伪称按时完成",
+  "policyId": "swing-atr-four-tier-20261112",
+  "previousReviewAsOf": "2026-12-07T08:43:37.791Z",
+  "dataSource": "腾讯财经前复权日线",
+  "input": "investment-reviews/2026-12-09-review-input.json",
+  "stocks": {
+    "sz002156": {
+      "levels": [
+        [
+          42.09,
+          42.09
+        ],
+        [
+          39.2,
+          39.2
+        ],
+        [
+          47.88,
+          47.88
+        ],
+        [
+          52.22,
+          52.22
+        ]
+      ],
+      "barCount": 641,
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sz002156,day,,,640,qfq",
+      "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
+      "trend": "下降趋势",
+      "dataDate": "2026-12-09",
+      "atr20": 2.894,
+      "referenceDate": "2026-12-09",
+      "candidateLevels": null,
+      "status": "adopted",
+      "referenceLevels": null,
+      "referencePrice": 43.54
+    },
+    "sz002463": {
+      "levels": [
+        [
+          89.44,
+          89.44
+        ],
+        [
+          82.45,
+          82.45
+        ],
+        [
+          103.43,
+          103.43
+        ],
+        [
+          113.93,
+          113.93
+        ]
+      ],
+      "barCount": 641,
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sz002463,day,,,640,qfq",
+      "reason": "波段四档顺序不成立，停止展示",
+      "trend": "下降趋势",
+      "dataDate": "2026-12-09",
+      "atr20": 6.527000000000001,
+      "referenceDate": "2026-12-09",
+      "candidateLevels": [
+        [
+          76.94,
+          76.94
+        ],
+        [
+          76.94,
+          76.94
+        ],
+        [
+          89.99,
+          89.99
+        ],
+        [
+          103.05,
+          103.05
+        ]
+      ],
+      "status": "pending",
+      "referenceLevels": [
+        [
+          89.44,
+          89.44
+        ],
+        [
+          82.45,
+          82.45
+        ],
+        [
+          103.43,
+          103.43
+        ],
+        [
+          113.93,
+          113.93
+        ]
+      ],
+      "referencePrice": 78.73
+    },
+    "sh600312": {
+      "levels": [
+        [
+          20.37,
+          20.37
+        ],
+        [
+          19.47,
+          19.47
+        ],
+        [
+          24.15,
+          24.15
+        ],
+        [
+          25.36,
+          25.36
+        ]
+      ],
+      "barCount": 641,
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh600312,day,,,640,qfq",
+      "reason": "复盘收盘与MA60比较；技术触价、转弱、账户许可和实际成交分别核验",
+      "trend": "上升趋势",
+      "dataDate": "2026-12-09",
+      "atr20": 0.9029999999999998,
+      "referenceDate": "2026-12-09",
+      "candidateLevels": null,
+      "status": "adopted",
+      "referenceLevels": null,
+      "referencePrice": 23.9
+    },
+    "sh601138": {
+      "levels": [
+        [
+          43.14,
+          43.14
+        ],
+        [
+          40.5,
+          40.5
+        ],
+        [
+          48.42,
+          48.42
+        ],
+        [
+          52.39,
+          52.39
+        ]
+      ],
+      "barCount": 641,
+      "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh601138,day,,,640,qfq",
+      "reason": "波段四档顺序不成立，停止展示",
+      "trend": "下降趋势",
+      "dataDate": "2026-12-09",
+      "atr20": 2.5085000000000006,
+      "referenceDate": "2026-12-09",
+      "candidateLevels": [
+        [
+          37.01,
+          37.01
+        ],
+        [
+          37.01,
+          37.01
+        ],
+        [
+          42.03,
+          42.03
+        ],
+        [
+          47.04,
+          47.04
+        ]
+      ],
+      "status": "pending",
+      "referenceLevels": [
+        [
+          43.14,
+          43.14
+        ],
+        [
+          40.5,
+          40.5
+        ],
+        [
+          48.42,
+          48.42
+        ],
+        [
+          52.39,
+          52.39
+        ]
+      ],
+      "referencePrice": 37.28
+    }
+  },
+  "marketGate": {
+    "policyId": "completed-month-ma20-v1",
+    "asOf": "2026-12-09",
+    "checkedAt": "2026-12-09T12:32:17.624Z",
+    "dataDate": "2026-11-30",
+    "lastCompleteMonth": "2026-11-30",
+    "monthCount": 20,
+    "ma20month": 3828.9590000000003,
+    "indexClose": 3674.49,
+    "frozen": true,
+    "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get?param=sh000001,month,,,45,qfq",
+    "reason": "最近完整月收盘未高于20个完整月收盘均值",
+    "weekly": {
+      "policyId": "weekly-ma10-ma20-three-state-v1",
+      "status": "weak",
+      "passed": false,
+      "asOf": "2026-12-09",
+      "checkedAt": "2026-12-09T12:32:17.624Z",
+      "dataDate": "2026-12-04",
+      "indexClose": 3618.69,
+      "ma10": 3670.4260000000004,
+      "ma20": 3784.6895000000004,
+      "maxTotalWeight": 0.6,
+      "maxSingleWeight": 0.18,
+      "allowedBuyTiers": [
+        0
+      ],
+      "source": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001,week,,,40,qfq"
+    }
+  },
+  "officialDisclosureCheck": {
+    "result": "未发现四家公司当日新增公告",
+    "checkedAt": "2026-12-09T12:32:17.624Z",
+    "dateRange": "2026-12-09",
+    "counts": {
+      "002463": 0,
+      "601138": 0,
+      "600312": 0,
+      "002156": 0
+    },
+    "codes": [
+      "600312",
+      "002156",
+      "601138",
+      "002463"
+    ],
+    "source": "https://www.cninfo.com.cn/new/hisAnnouncement/query"
+  },
+  "nextScheduled": "2026-12-14 16:30",
+  "accountDisclosure": {
+    "accountsApiEmpty": false,
+    "privateAccountFieldsIncluded": false
+  },
+  "result": "价格观察，不是买卖许可；市场闸门未通过"
+}
