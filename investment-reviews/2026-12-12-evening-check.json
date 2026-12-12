@@ -1,0 +1,54 @@
+{
+  "checkType": "daily-official-disclosure-and-material-event",
+  "asOf": "2026-12-12",
+  "checkedAt": "2026-12-12T12:38:36Z",
+  "checkedAtBeijing": "2026-12-12T20:38:36+08:00",
+  "sourceScope": "公司/交易所/巨潮原始披露；本轮核验新发现公告并去重，未更新价格档位",
+  "result": "发现需纳入后续公司治理、现金使用和持有逻辑核验的正式披露；未发现证据足以把任何持有逻辑标为invalidated。",
+  "stocks": {
+    "sh600312": {
+      "status": "pending",
+      "announcement": "控股股东申请将避免同业竞争承诺延期至2032-03-28；议案尚待股东会审议。公司披露整合仍涉及资产、人员和业务，需继续论证实施。治理与业务边界仍待核验，不单独视为持有逻辑失效。",
+      "officialDisclosureDate": "2026-12-05",
+      "discoveredAt": "2026-12-12T20:32:47+08:00",
+      "source": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-05/600312_20261205_C7LV.pdf"
+    },
+    "sz002156": {
+      "status": "pending",
+      "announcements": [
+        {
+          "announcementId": "2026-076",
+          "title": "与专业投资机构共同投资基金暨关联交易",
+          "officialDisclosureDate": "2026-12-09",
+          "discoveredAt": "2026-12-12T20:32:47+08:00",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225716855.PDF",
+          "finding": "以自有资金认缴3,000万元，占首轮认缴20%；共同投资方与公司受同一股东控制，关联交易。缴款、投向及回报待核验。"
+        },
+        {
+          "announcementId": "2026-077",
+          "title": "新增回购贷款专用账户",
+          "officialDisclosureDate": "2026-12-11",
+          "discoveredAt": "2026-12-12T20:32:47+08:00",
+          "source": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720411.PDF",
+          "finding": "专项贷款承诺最高2.7亿元且不超过实际回购额90%，期限3年；新增专户。承诺与开户不证明贷款已提款或回购已执行，融资成本及现金流影响待核验。"
+        }
+      ]
+    },
+    "sh601138": {
+      "status": "pending",
+      "announcement": "与鼎捷数智部分股东续签一致行动协议，安排延至2029-12-10；各方合计持有鼎捷数智20%，公告称不导致其控制权变更。属于参股治理及稳定性事项，不等同工业富联主营利润改善。",
+      "officialDisclosureDate": "2026-12-10",
+      "discoveredAt": "2026-12-12T20:32:47+08:00",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-12-10/1225716555.PDF"
+    },
+    "sz002463": {
+      "status": "checked-no-material-thesis-change",
+      "announcement": "12月5日披露吸收合并全资子公司普江仓储的工商注销登记已完成，属既有内部整合事项进展；未见其单独改变主营经营逻辑的证据。",
+      "officialDisclosureDate": "2026-12-04",
+      "discoveredAt": "2026-12-12T20:32:47+08:00",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-12-05/1225707429.PDF"
+    }
+  },
+  "queryNote": "CNINFO historical-query POST returned zero results for the date filter; latest-event listings and the cited original company/ exchange PDFs were used to verify the above filings instead.",
+  "pricing": "Not recalculated; daily event check only."
+}
