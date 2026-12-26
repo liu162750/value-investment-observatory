@@ -1,0 +1,36 @@
+{
+  "checkType": "daily-official-disclosure-and-material-event",
+  "checkedAt": "2026-12-26T08:29:13.697Z",
+  "asOf": "2026-12-26",
+  "sourceScope": "巨潮资讯2026-12-24至12-26公告；核对上交所公告与股东会决议",
+  "events": [
+    {
+      "announcementId": "1225746636",
+      "symbol": "sh600312",
+      "title": "平高电气临时股东会通过同业竞争承诺延期及金融服务协议",
+      "officialDisclosureDate": "2026-12-26",
+      "eventDate": "2026-12-25",
+      "checkedAt": "2026-12-26T08:29:13.697Z",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746636.PDF",
+      "summary": "12月25日股东会通过日常关联交易额度、与中电装财务有限公司金融服务协议及控股股东避免同业竞争承诺延期议案。延期至2032年3月28日，已不再是待股东会审议。研究判断：业务边界与承诺兑现仍需跟踪；延期获批不等于同业竞争已解决，也不足以单独确认主营逻辑失效。"
+    },
+    {
+      "announcementId": "1225746643",
+      "symbol": "sh600312",
+      "title": "平高电气拟接受控股股东科研委托贷款",
+      "officialDisclosureDate": "2026-12-26",
+      "checkedAt": "2026-12-26T08:29:13.697Z",
+      "source": "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746643.PDF",
+      "summary": "拟通过关联财务公司接受国有资本经营预算资金1040万元，期限3年、利率2.3%，用于相关科研项目，具备条件时依法转为股权投资。董事会已审议，关联董事回避；公告未证明已提款或转股。研究判断：跟踪实际提款、项目回报及潜在股本变化，尚不足以改变长期逻辑结论。"
+    }
+  ],
+  "supplementarySources": [
+    "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746636.PDF",
+    "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746643.PDF",
+    "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746651.PDF",
+    "https://static.cninfo.com.cn/finalpage/2026-12-26/1225746648.PDF"
+  ],
+  "otherFindings": "股东会通过金融服务协议；董事会通过2027年度提质增效重回报行动方案。其余三股未检出新增公告。",
+  "status": "pending",
+  "pricing": "未重算价格档位，未修改账户或持仓。"
+}
